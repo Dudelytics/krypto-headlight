@@ -169,76 +169,20 @@ BIP-Wachstum von 4,3 % auf Jahresrate</strong>. Am Freitag war laut CME
 FedWatch, über das MarketWatch berichtete, eine <strong>Zinserhöhung um
 25 Basispunkte am 9. Dezember</strong> nahezu vollständig eingepreist.
 Der Markt rechnet im Dezember mit teurerem Geld.</p>
-<details class="data-details">
-<summary>
-Datentabelle: ETF-Flüsse nach Handelstag
-</summary>
+<details class="data-details" markdown="0">
+<summary>Datentabelle: ETF-Flüsse nach Handelstag</summary>
 <table>
-<caption>
-US-Spot-Bitcoin-ETFs: Nettoflüsse in Mio. US-Dollar
-</caption>
-<thead>
-<tr>
-<th scope="col">
-Handelstag
-</th>
-<th scope="col">
-Nettofluss
-</th>
-</tr>
-</thead>
+<caption>US-Spot-Bitcoin-ETFs: Nettoflüsse in Mio. US-Dollar</caption>
+<thead><tr><th scope="col">Handelstag</th><th scope="col">Nettofluss</th></tr></thead>
 <tbody>
-<tr>
-<th scope="row">
-<ol start="23" type="1">
-<li>November
-</th>
-<td>
-−569,7
-</td>
-</tr>
-<tr>
-<th scope="row">
-<ol start="24" type="1">
-<li>November
-</th>
-<td>
-−231,4
-</td>
-</tr>
-<tr>
-<th scope="row">
-<ol start="25" type="1">
-<li>November
-</th>
-<td>
-−453,0
-</td>
-</tr>
-<tr>
-<th scope="row">
-<ol start="27" type="1">
-<li>November
-</th>
-<td>
-−389,0
-</td>
-</tr>
-<tr>
-<th scope="row">
-Wochensumme
-</th>
-<td>
-−1.643,1
-</td>
-</tr>
+<tr><th scope="row">23.11.</th><td>−569,7</td></tr>
+<tr><th scope="row">24.11.</th><td>−231,4</td></tr>
+<tr><th scope="row">25.11.</th><td>−453,0</td></tr>
+<tr><th scope="row">27.11.</th><td>−389,0</td></tr>
+<tr><th scope="row">Wochensumme</th><td>−1.643,1</td></tr>
 </tbody>
 </table>
-</details></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol>
+</details>
 <p><strong>Die Schweiz bekommt ihren ersten Spot-Bitcoin-ETF.</strong>
 Der <strong>Bitcoin Fund ETF (BBIT)</strong> startete am <strong>26.
 November</strong> an der SIX Swiss Exchange. Der Fonds hält Bitcoin
@@ -604,4 +548,5 @@ href="https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-b
 · <a
 href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.ga.html">EZB</a>.</li>
 </ul>
+<p><strong>Korrektur vom 28.11.2026:</strong> Die ETF-Tabelle wurde technisch korrigiert; die Beträge sind unverändert.</p>
 </div>
