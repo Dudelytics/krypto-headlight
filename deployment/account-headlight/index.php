@@ -179,6 +179,11 @@ else {
 dude_page_start($readerEnglish ? 'Crypto-Headlight' : 'Krypto-Headlight', $readerEnglish ? 'The weekly briefing · directly in your account' : 'Die Wochenlage · direkt im Account');
 ?>
 <style>
+#hl-account .hl-reader{color-scheme:light;background:#fff;color:#211e1c}
+#hl-account .hl-reader :where(article,section,div,p,h1,h2,h3,h4,h5,h6,ul,ol,li,dl,dt,dd,strong,em,b,i,blockquote,pre,code,table,thead,tbody,tr,th,td,caption,time,span,details,summary,figure,figcaption,small){color:inherit}
+#hl-account .hl-reader :is(table,th,td,pre,code,blockquote){background:#f8f6f3}
+#hl-account .hl-reader a{color:#963d23}
+#hl-account .hl-reader a[aria-current="page"]{background:#963d23;color:white}
 #hl-account .hl-reader :is(h2,h3,h4,table,hr){clear:both}
 #hl-account .hl-reader p.hl-copy{margin:0 0 1.05em;line-height:1.62}
 #hl-account .hl-photo figcaption{overflow-wrap:anywhere}
