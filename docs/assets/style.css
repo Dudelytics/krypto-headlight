@@ -101,3 +101,5 @@ article{padding-top:32px}
 .hl50 table{width:100%;font-size:.91em;overflow-wrap:anywhere}
 .hl50 h2[id]{scroll-margin-top:5rem}
 @media(max-width:700px){.hl50 .issuecontents ol{columns:1}.hl50 figure.foto{float:none;margin:1.4em auto;width:72%;max-width:245px}.hl50 figure.ezb{max-width:185px}.hl50 figure.wallstreet{width:100%;max-width:360px}.hl50 table{font-size:14px}.hl50 :is(td,th){padding:.28em}}
+.hl50 p.hl-copy{line-height:1.62;margin:0 0 1.05em;orphans:3;widows:3}
+@media(min-width:700px){.hl50 p.hl-copy{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}

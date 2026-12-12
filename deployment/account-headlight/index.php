@@ -52,14 +52,28 @@ function hl_node(DOMNode $node): string {
     if ($tag === 'img') return hl_image($node);
     if (in_array($tag, ['script','style','iframe','object','embed','form','input','button','svg','math','img','link','meta'], true)) return '';
     $body = ''; foreach ($node->childNodes as $child) $body .= hl_node($child);
-    if (!in_array($tag, ['article','section','div','p','h1','h2','h3','h4','h5','h6','ul','ol','li','dl','dt','dd','strong','em','b','i','blockquote','pre','code','a','table','thead','tbody','tr','th','td','caption','br','hr','time','span','details','summary','figure','figcaption','nav'], true)) return $body;
+    if (!in_array($tag, ['article','section','div','p','h1','h2','h3','h4','h5','h6','ul','ol','li','dl','dt','dd','strong','em','b','i','blockquote','pre','code','a','table','thead','tbody','tr','th','td','caption','br','hr','time','span','details','summary','figure','figcaption','small','nav'], true)) return $body;
     $attrs = '';
     if (in_array($node->getAttribute('lang'), ['de','en'], true)) $attrs .= ' lang="'.hl_escape($node->getAttribute('lang')).'"';
     if ($tag === 'nav' && in_array('language-switch', preg_split('/\s+/', $node->getAttribute('class')), true)) $attrs .= ' class="hl-tabs" aria-label="Language / Sprache"';
     if ($node->getAttribute('aria-current') === 'page') $attrs .= ' aria-current="page"';
     if ($tag === 'th' && in_array($node->getAttribute('scope'), ['col','row','colgroup','rowgroup'], true)) $attrs .= ' scope="'.hl_escape($node->getAttribute('scope')).'"';
     if ($tag === 'caption') $attrs .= ' style="text-align:left;font-size:14px;line-height:1.5;padding-bottom:10px"';
-    if ($tag === 'figure') $attrs .= ' style="margin:28px 0"';
+    // Only fixed reader styles, never import CSS from remote HTML.
+    $classes = preg_split('/\s+/', trim($node->getAttribute('class')));
+    if ($tag === 'figure') {
+        $style = 'margin:28px 0;clear:both';
+        if (in_array('foto', $classes, true)) {
+            $style = 'float:right;width:30%;max-width:225px;margin:4px 0 16px 22px;break-inside:avoid';
+            if (in_array('ezb', $classes, true)) $style = 'float:left;width:24%;max-width:175px;margin:4px 22px 16px 0;break-inside:avoid';
+            if (in_array('wallstreet', $classes, true)) $style = 'float:right;width:36%;max-width:265px;margin:4px 0 16px 22px;break-inside:avoid';
+            $attrs .= ' class="hl-photo"';
+        }
+        $attrs .= ' style="'.$style.'"';
+    }
+    if ($tag === 'p' && in_array('hl-copy', $classes, true)) $attrs .= ' class="hl-copy"';
+    if ($tag === 'p' && in_array('sources50', $classes, true)) $attrs .= ' style="font-size:14px;line-height:1.45"';
+    if ($tag === 'small') $attrs .= ' style="display:block;font-size:12px"';
     if ($tag === 'figcaption') $attrs .= ' style="font-size:14px;line-height:1.5;margin-top:8px"';
     if ($tag === 'div' && in_array('source-notes', preg_split('/\s+/', $node->getAttribute('class')), true)) $attrs .= ' class="source-notes" style="font-size:14px;line-height:1.55;margin-top:40px;padding-top:16px;border-top:1px solid #C7BDB4"';
     if ($node->hasAttribute('id') && preg_match('/^[a-zA-Z][a-zA-Z0-9_-]{0,100}$/D', $node->getAttribute('id'))) $attrs .= ' id="'.htmlspecialchars($node->getAttribute('id'), ENT_QUOTES, 'UTF-8').'"';
@@ -142,7 +156,7 @@ if (hl_route($page) === null) { http_response_code(404); $page=null; }
 $html=''; $error=''; $stale=false; $fetchedAt=null;
 if ($page === null) $error='Diese Ausgabe ist nicht verfügbar.';
 else {
-    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r7';
+    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r8';
     $cachePath=$cacheDir.'/'.hash('sha256',$page).'.json';
     $cached = is_file($cachePath) ? json_decode((string)@file_get_contents($cachePath),true) : null;
     if (!is_array($cached) || !is_string($cached['html'] ?? null) || !is_int($cached['at'] ?? null)) $cached=null;
@@ -164,6 +178,13 @@ else {
 }
 dude_page_start($readerEnglish ? 'Crypto-Headlight' : 'Krypto-Headlight', $readerEnglish ? 'The weekly briefing · directly in your account' : 'Die Wochenlage · direkt im Account');
 ?>
+<style>
+#hl-account .hl-reader :is(h2,h3,h4,table,hr){clear:both}
+#hl-account .hl-reader p.hl-copy{margin:0 0 1.05em;line-height:1.62}
+#hl-account .hl-photo figcaption{overflow-wrap:anywhere}
+@media(min-width:700px){#hl-account .hl-reader p.hl-copy{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}
+@media(max-width:699px){#hl-account .hl-reader .hl-photo{float:none!important;margin:1.1em auto!important;width:60%!important;max-width:190px!important}}
+</style>
 <div id="hl-account" lang="<?= $readerEnglish ? 'en' : 'de' ?>">
 <div class="hl-masthead" style="margin:0 0 24px;background:#070605"><img src="<?= hl_escape(dude_page_href('/headlight/?image='.rawurlencode('/assets/images/headlight-masthead'.($readerEnglish?'-en':'').'.webp'))) ?>" width="2172" height="724" alt="<?= $readerEnglish?'Dudelytics Crypto-Headlight – The weekly briefing on the productive crypto market':'Dudelytics Krypto-Headlight – Die Wochenlage des produktiven Kryptomarkts' ?>" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto"></div>
 <nav class="hl-tabs" aria-label="Headlight">
