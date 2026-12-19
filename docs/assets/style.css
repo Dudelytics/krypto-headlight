@@ -103,3 +103,17 @@ article{padding-top:32px}
 @media(max-width:700px){.hl50 .issuecontents ol{columns:1}.hl50 figure.foto{float:none;margin:1.4em auto;width:72%;max-width:245px}.hl50 figure.ezb{max-width:185px}.hl50 figure.wallstreet{width:100%;max-width:360px}.hl50 table{font-size:14px}.hl50 :is(td,th){padding:.28em}}
 .hl50 p.hl-copy{line-height:1.62;margin:0 0 1.05em;orphans:3;widows:3}
 @media(min-width:700px){.hl50 p.hl-copy{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}
+
+/* Headlight 2026-12-19: illustrated edition, scoped to this issue. */
+.hl51 .section-title{clear:both;color:var(--accent);border-top:1px solid var(--line);padding-top:18px;margin-top:2em}
+.hl51 .topic-title{clear:both;margin-top:1.55em}
+.hl51 .toc{columns:2;column-gap:2em;background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:1.1em 1.1em 1.1em 2.4em;font-size:.88em}
+.hl51 .toc li{break-inside:avoid;margin-bottom:.5em}
+.hl51 .toc a{text-decoration:none}
+.hl51 .foto{max-width:310px;width:34%}.hl51 .foto.left{float:left;margin:3px 1.4em 1em 0}
+.hl51 .chart{clear:both;max-width:100%;margin:1.5em 0}.hl51 figure img{border-radius:9px}
+.hl51 .credit{display:block;font-size:.85em;margin-top:.25em}
+.hl51 .data-details{clear:both;background:var(--tint);border:1px solid var(--line);border-radius:10px;margin:1em 0;padding:.6em 1em}.hl51 summary{cursor:pointer;color:var(--accent);font-weight:700}
+.hl51 .table-scroll{clear:both;overflow-x:auto;margin:1em 0}.hl51 .table-scroll table{display:table;width:100%;min-width:0}.hl51 .table-scroll :is(th,td){white-space:normal;overflow-wrap:anywhere;vertical-align:top;text-align:left}.hl51 .table-scroll td.number{text-align:right;font-variant-numeric:tabular-nums}
+.hl51 .source-notes{clear:both;font-size:14px;line-height:1.55}
+@media(max-width:700px){.hl51 .toc{columns:1}.hl51 figure.foto,.hl51 figure.foto.left{float:none;margin:1.1em auto;width:72%;max-width:245px}.hl51 .table-scroll table{font-size:13px}}
