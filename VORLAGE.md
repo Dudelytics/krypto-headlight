@@ -14,6 +14,8 @@ discussion_url: "https://github.com/Dudelytics/krypto-headlight/discussions/[Num
 ---
 ```
 
+**Inhaltsverzeichnis (vor dem Leitartikel):** Alle Hauptabschnitte als sichtbare Sprunglinks in der jeweiligen Sprache, einschließlich Praxistest und Wochenfragen, sofern vorhanden. ASCII-IDs als Sprungziele verwenden. Vor der Freigabe auf der öffentlichen Seite und im Accountbereich testen.
+
 ## Die Woche in drei Sätzen
 [Dude macht Appetit: drei zugängliche Sätze über das, was diese Woche los war und was wir uns gemeinsam anschauen. Konkrete Themen, Spannungsbogen, persönliche Einladung; keine Zahlenparade oder Fachkürzel. Noch keine vollständige Zusammenfassung.]
 

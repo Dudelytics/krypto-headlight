@@ -16,7 +16,22 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <div class="hl52 hl51 hl50" lang="de" markdown="0">
 <p class="hl-copy"><em>Warum sich die Zukunft von Krypto nicht am Kurs, sondern am Vertrauen entscheidet.</em></p>
 <p class="hl-copy"><strong>Die Woche in drei Sätzen:</strong> Bitcoin legt über Weihnachten kräftig zu, während der produktive Kryptomarkt hinter der Erholung des Gesamtmarkts zurückbleibt. Sicherheitsvorfälle, stockende Liquidität und der Wettlauf um quantenresistente Signaturen stellen die Branche auf die Probe. Und während manche noch über die Zukunft der Blockchain reden, lösen andere mit ihr längst ganz konkrete wirtschaftliche Probleme.</p>
-<p class="hl-copy">Vertraue keiner Bank, keinem Staat, keiner Zentralbank. Vertraue keinem Finanzberater und schon gar nicht dem traditionellen Finanzsystem. Vertraue stattdessen unserer Börse, unserem Stablecoin, unserem Kreditprotokoll, unseren Entwicklern und natürlich unserem Token.</p>
+<nav class="headlight-toc" aria-label="Inhaltsverzeichnis">
+<p><strong>Inhaltsverzeichnis</strong></p>
+<ol class="toc">
+<li><a href="#leitartikel">Leitartikel: It’s the Trust, Stupid!</a></li>
+<li><a href="#markt-der-woche">Markt der Woche</a></li>
+<li><a href="#politik">Politik</a></li>
+<li><a href="#wirtschaft">Wirtschaft</a></li>
+<li><a href="#gesellschaft">Gesellschaft</a></li>
+<li><a href="#der-praxistest-mining-jenseits-von-bitcoin">Der Praxistest – Mining jenseits von Bitcoin</a></li>
+<li><a href="#was-wurde-aus-unseren-fragen-der-vergangenen-woche">Was wurde aus unseren Fragen der vergangenen Woche?</a></li>
+<li><a href="#was-uns-in-der-kommenden-woche-interessiert">Was uns in der kommenden Woche interessiert</a></li>
+<li><a href="#die-gute-nachricht-der-woche">Die gute Nachricht der Woche</a></li>
+<li><a href="#zum-schluss">Zum Schluss</a></li>
+</ol>
+</nav>
+<p class="hl-copy" id="leitartikel">Vertraue keiner Bank, keinem Staat, keiner Zentralbank. Vertraue keinem Finanzberater und schon gar nicht dem traditionellen Finanzsystem. Vertraue stattdessen unserer Börse, unserem Stablecoin, unserem Kreditprotokoll, unseren Entwicklern und natürlich unserem Token.</p>
 <p class="hl-copy">Herzlich willkommen im Kryptomarkt.</p>
 <p class="hl-copy">Eine Branche, die angetreten ist, Vertrauen durch Mathematik zu ersetzen, hat in den vergangenen Jahren erstaunlich viele neue Gelegenheiten geschaffen, anderen Menschen das eigene Geld anzuvertrauen. Und die Ergebnisse sind nicht durchweg überzeugend.</p>
 <p class="hl-copy">Laut CertiK entstanden 2026 bis zum 14. Dezember durch 850 Sicherheitsvorfälle Schäden in Höhe von 9,6 Milliarden Dollar. Allein der Raubzug bei Binance am 29. Oktober kostete laut Chainalysis rund 6,4 Milliarden Dollar und steht damit für etwa zwei Drittel dieser Summe. Chainalysis beziffert den Wert der gestohlenen Vermögenswerte in seiner Bilanz vom 17. Dezember auf rund zehn Milliarden Dollar.</p>

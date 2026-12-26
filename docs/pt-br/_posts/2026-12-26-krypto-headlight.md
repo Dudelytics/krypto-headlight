@@ -15,7 +15,22 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <div class="hl52 hl51 hl50" lang="pt-br" markdown="0">
 <p class="hl-copy"><em>Por que o futuro das criptomoedas não depende do preço, mas da confiança.</em></p>
 <p class="hl-copy"><strong>A semana em três frases:</strong> O Bitcoin registra forte alta durante o Natal, enquanto o mercado produtivo de criptomoedas fica atrás da recuperação do mercado como um todo. Incidentes de segurança, liquidez restrita e a corrida pelas assinaturas resistentes à computação quântica colocam o setor à prova. E enquanto alguns ainda discutem o futuro da blockchain, outros já vêm resolvendo, há muito tempo, problemas econômicos bem concretos com ela.</p>
-<p class="hl-copy">Não confie em nenhum banco, em nenhum governo, em nenhum banco central. Não confie em nenhum consultor financeiro e, muito menos, no sistema financeiro tradicional. Em vez disso, confie na nossa bolsa de valores, na nossa stablecoin, no nosso protocolo de crédito, nos nossos desenvolvedores e, é claro, no nosso token.</p>
+<nav class="headlight-toc" aria-label="Índice">
+<p><strong>Índice</strong></p>
+<ol class="toc">
+<li><a href="#leitartikel">Editorial: It’s the Trust, Stupid!</a></li>
+<li><a href="#markt-der-woche">Mercado da semana</a></li>
+<li><a href="#politik">Política</a></li>
+<li><a href="#wirtschaft">Economia</a></li>
+<li><a href="#gesellschaft">Sociedade</a></li>
+<li><a href="#der-praxistest-mining-jenseits-von-bitcoin">O teste prático – Mineração além do Bitcoin</a></li>
+<li><a href="#was-wurde-aus-unseren-fragen-der-vergangenen-woche">O que aconteceu com as nossas perguntas da semana passada?</a></li>
+<li><a href="#was-uns-in-der-kommenden-woche-interessiert">O que nos interessa na próxima semana</a></li>
+<li><a href="#die-gute-nachricht-der-woche">A boa notícia da semana</a></li>
+<li><a href="#zum-schluss">Para concluir</a></li>
+</ol>
+</nav>
+<p class="hl-copy" id="leitartikel">Não confie em nenhum banco, em nenhum governo, em nenhum banco central. Não confie em nenhum consultor financeiro e, muito menos, no sistema financeiro tradicional. Em vez disso, confie na nossa bolsa de valores, na nossa stablecoin, no nosso protocolo de crédito, nos nossos desenvolvedores e, é claro, no nosso token.</p>
 <p class="hl-copy">Sejam muito bem-vindos ao mercado de criptomoedas.</p>
 <p class="hl-copy">Um setor que se propôs a substituir a confiança pela matemática criou, nos últimos anos, um número surpreendente de novas oportunidades para que as pessoas confiem seu dinheiro a terceiros. E os resultados não são, em todos os casos, convincentes.</p>
 <p class="hl-copy">De acordo com a CertiK, até 14 de dezembro de 2026, 850 incidentes de segurança causaram prejuízos no valor de 9,6 bilhões de dólares. Somente o ataque à Binance, ocorrido em 29 de outubro, custou cerca de 6,4 bilhões de dólares, segundo a Chainalysis, representando assim cerca de dois terços desse valor. A Chainalysis estima o valor dos ativos roubados, em seu relatório de 17 de dezembro, em cerca de dez bilhões de dólares.</p>

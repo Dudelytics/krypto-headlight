@@ -15,7 +15,22 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <div class="hl52 hl51 hl50" lang="en" markdown="0">
 <p class="hl-copy"><em>Why the future of crypto depends not on price, but on trust.</em></p>
 <p class="hl-copy"><strong>The Week in Three Sentences:</strong> Bitcoin surges over Christmas, while the productive crypto market lags behind the overall market’s recovery. Security incidents, tight liquidity, and the race for quantum-resistant signatures are putting the industry to the test. And while some are still debating the future of blockchain, others have long been using it to solve very concrete economic problems.</p>
-<p class="hl-copy">Don't trust any bank, any government, or any central bank. Don't trust any financial advisor—and certainly not the traditional financial system. Instead, trust our exchange, our stablecoin, our lending protocol, our developers, and, of course, our token.</p>
+<nav class="headlight-toc" aria-label="Contents">
+<p><strong>Contents</strong></p>
+<ol class="toc">
+<li><a href="#leitartikel">Editorial: It’s the Trust, Stupid!</a></li>
+<li><a href="#markt-der-woche">Market of the Week</a></li>
+<li><a href="#politik">Politics</a></li>
+<li><a href="#wirtschaft">Economy</a></li>
+<li><a href="#gesellschaft">Society</a></li>
+<li><a href="#der-praxistest-mining-jenseits-von-bitcoin">The Real-World Test – Mining Beyond Bitcoin</a></li>
+<li><a href="#was-wurde-aus-unseren-fragen-der-vergangenen-woche">What happened to the questions we asked last week?</a></li>
+<li><a href="#was-uns-in-der-kommenden-woche-interessiert">What We're Watching Next Week</a></li>
+<li><a href="#die-gute-nachricht-der-woche">The Good News of the Week</a></li>
+<li><a href="#zum-schluss">In conclusion</a></li>
+</ol>
+</nav>
+<p class="hl-copy" id="leitartikel">Don't trust any bank, any government, or any central bank. Don't trust any financial advisor—and certainly not the traditional financial system. Instead, trust our exchange, our stablecoin, our lending protocol, our developers, and, of course, our token.</p>
 <p class="hl-copy">Welcome to the crypto market.</p>
 <p class="hl-copy">An industry that has set out to replace trust with mathematics has, in recent years, created a surprising number of new opportunities for people to entrust their money to others. And the results are not entirely convincing.</p>
 <p class="hl-copy">According to CertiK, 850 security incidents between 2026 and December 14 resulted in losses totaling $9.6 billion. The Binance hack on October 29 alone cost approximately $6.4 billion, according to Chainalysis, accounting for about two-thirds of that total. In its December 17 report, Chainalysis estimated the value of the stolen assets at approximately $10 billion.</p>

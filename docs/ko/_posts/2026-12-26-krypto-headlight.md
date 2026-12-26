@@ -15,7 +15,22 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <div class="hl52 hl51 hl50" lang="ko" markdown="0">
 <p class="hl-copy"><em>왜 암호화폐의 미래는 시세가 아니라 신뢰에 달려 있는가.</em></p>
 <p class="hl-copy"><strong>이번 주를 세 문장으로 요약하면:</strong> 비트코인은 크리스마스 기간 동안 급등한 반면, 생산적 암호화폐 시장은 전체 시장의 회복세를 따라가지 못했다. 보안 사고, 유동성 부족, 양자 저항성 서명 기술 개발 경쟁 등이 업계에 시련을 안기고 있다. 한편, 일부는 여전히 블록체인의 미래에 대해 논의하고 있는 반면, 다른 이들은 이미 블록체인을 활용해 구체적인 경제적 문제들을 해결하고 있다.</p>
-<p class="hl-copy">어떤 은행도, 어떤 국가도, 어떤 중앙은행도 믿지 마십시오. 어떤 금융 자문가도 믿지 말고, 전통적인 금융 시스템은 더더욱 믿지 마십시오. 대신 우리 거래소, 우리 스테이블코인, 우리 대출 프로토콜, 우리 개발자들, 그리고 물론 우리 토큰을 믿으십시오.</p>
+<nav class="headlight-toc" aria-label="목차">
+<p><strong>목차</strong></p>
+<ol class="toc">
+<li><a href="#leitartikel">사설: It’s the Trust, Stupid!</a></li>
+<li><a href="#markt-der-woche">이번 주의 시장</a></li>
+<li><a href="#politik">정치</a></li>
+<li><a href="#wirtschaft">경제</a></li>
+<li><a href="#gesellschaft">사회</a></li>
+<li><a href="#der-praxistest-mining-jenseits-von-bitcoin">실전 테스트 – 비트코인을 넘어선 채굴</a></li>
+<li><a href="#was-wurde-aus-unseren-fragen-der-vergangenen-woche">지난주에 제기했던 질문들은 어떻게 되었을까요?</a></li>
+<li><a href="#was-uns-in-der-kommenden-woche-interessiert">다음 주에 우리가 주목할 점</a></li>
+<li><a href="#die-gute-nachricht-der-woche">이번 주의 좋은 소식</a></li>
+<li><a href="#zum-schluss">마지막으로</a></li>
+</ol>
+</nav>
+<p class="hl-copy" id="leitartikel">어떤 은행도, 어떤 국가도, 어떤 중앙은행도 믿지 마십시오. 어떤 금융 자문가도 믿지 말고, 전통적인 금융 시스템은 더더욱 믿지 마십시오. 대신 우리 거래소, 우리 스테이블코인, 우리 대출 프로토콜, 우리 개발자들, 그리고 물론 우리 토큰을 믿으십시오.</p>
 <p class="hl-copy">암호화폐 시장에 오신 것을 진심으로 환영합니다.</p>
 <p class="hl-copy">수학을 통해 신뢰를 대체하려 나선 한 산업은 지난 몇 년간 다른 사람들에게 자신의 돈을 맡길 수 있는 놀라운 수의 새로운 기회를 창출해 냈습니다. 그리고 그 결과는 전적으로 설득력 있는 것만은 아닙니다.</p>
 <p class="hl-copy">CertiK에 따르면, 2026년 12월 14일까지 발생한 850건의 보안 사고로 인해 96억 달러 규모의 피해가 발생했다. Chainalysis에 따르면, 10월 29일 발생한 바이낸스 해킹 사건만으로도 약 64억 달러의 손실이 발생했으며, 이는 전체 손실액의 약 3분의 2를 차지한다. Chainalysis는 12월 17일 발표된 보고서에서 도난당한 자산의 가치를 약 100억 달러로 추산했다.</p>
