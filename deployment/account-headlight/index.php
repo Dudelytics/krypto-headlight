@@ -212,7 +212,7 @@ elseif ($legacyEdition) {
     if ($edition===false || trim($edition)==='') $error=$readerLabels[6]; else $html=$edition;
 }
 else {
-    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r10';
+    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r11';
     $cachePath=$cacheDir.'/'.hash('sha256',$page).'.json';
     $cached = is_file($cachePath) ? json_decode((string)@file_get_contents($cachePath),true) : null;
     if (!is_array($cached) || !is_string($cached['html'] ?? null) || !is_int($cached['at'] ?? null)) $cached=null;

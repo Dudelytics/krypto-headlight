@@ -93,14 +93,14 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 </figure>
 <h3 id="weihnachten-ist-nicht-für-alle">크리스마스는 모든 사람을 위한 것이 아니다</h3>
 <p class="hl-copy">7개 생산 부문 중 단 3개 부문만이 주간 비교 기준에서 상승세를 기록했습니다. 인공지능이 3.4%로 선두를 달리고 있으며, 스마트 계약 플랫폼이 2.8%, 프라이버시가 약 1%로 그 뒤를 이었습니다. 디파이(DeFi)는 제자리걸음을 보이고 있는 반면, 상호운용성은 약 2% 하락하며 최하위를 기록했습니다.</p>
-<p class="hl-copy">그리고 토요일 이른 아침, 상황은 다시 어두워졌습니다. 오전 1시부터 7시 12분 사이에 DPMI 지수는 82.5점에서 81.2점으로 하락하며, 불과 몇 시간 만에 약 1.5%의 손실을 기록했습니다. 현재 7일 이동평균을 기준으로 보면 약 1% 하락한 상태입니다. DPMI HQ는 83.6포인트를 기록하며 주간 기준으로 아주 소폭의 상승세를 보이며 다소 더 나은 모습을 보이고 있습니다.</p>
-<p class="hl-copy">우리의 ‘Dude Fear &amp; Greed’ 지수는 지난주 토요일 오전 기준 기록된 수치인 37점에서 27점 조금 못 미치는 수준으로 떨어졌습니다. 동시에 ‘Dude-VIX’ 지수는 24점에서 39점 조금 못 미치는 수준으로 상승했습니다. 위험 감수 성향이 줄어들고 시장 스트레스는 커지고 있습니다.</p>
-<p class="hl-copy">광범위한 회복은 이런 모습이 아니다. 주가는 일부에서만 반등하고 있는 반면, 시장 신뢰도는 이미 다시 위축되고 있다.</p>
 <figure class="hl-chart hl-chart-centered">
 <a href="https://dudelytics.com/dpmi/" aria-label="공개 데이터 소스로"><img src="/assets/images/2026-12-26/02-sectors.png" alt="DPMI의 7개 부문" width="1605" height="840" loading="lazy" decoding="async"></a>
 <figcaption>DPMI의 7개 부문 <a class="hl-enlarge" href="https://headlight.dudelytics.com/assets/images/2026-12-26/02-sectors.png" target="_blank" rel="noopener noreferrer">차트 확대</a></figcaption>
 </figure>
+<p class="hl-copy">그리고 토요일 이른 아침, 상황은 다시 어두워졌습니다. 오전 1시부터 7시 12분 사이에 DPMI 지수는 82.5점에서 81.2점으로 하락하며, 불과 몇 시간 만에 약 1.5%의 손실을 기록했습니다. 현재 7일 이동평균을 기준으로 보면 약 1% 하락한 상태입니다. DPMI HQ는 83.6포인트를 기록하며 주간 기준으로 아주 소폭의 상승세를 보이며 다소 더 나은 모습을 보이고 있습니다.</p>
+<p class="hl-copy">우리의 ‘Dude Fear &amp; Greed’ 지수는 지난주 토요일 오전 기준 기록된 수치인 37점에서 27점 조금 못 미치는 수준으로 떨어졌습니다. 동시에 ‘Dude-VIX’ 지수는 24점에서 39점 조금 못 미치는 수준으로 상승했습니다. 위험 감수 성향이 줄어들고 시장 스트레스는 커지고 있습니다.</p>
 <figure class="native-figure hl-chart hl-chart-pair"><div class="figure-series">Dudelytics · DPMI Family</div><div class="figure-title">주중 시장 분위기와 시장 긴장감</div><div class="chart-pair"><div class="chart-pane"><div class="chart-label">Dude Fear &amp; Greed</div><a href="https://dudelytics.com/dpmi/" aria-label="Dudelytics DPMI"><div class="plot-crop"><img src="/assets/images/2026-12-26/05-fg.jpg" width="1120" height="438" alt="12월 19일부터 26일까지의 Dude Fear &amp; Greed 지수: 39.5점에서 25.8점으로 하락; 한때 52.9점까지 반등." loading="lazy" decoding="async"></div></a><a class="hl-enlarge" href="https://headlight.dudelytics.com/assets/images/2026-12-26/05-fg.jpg" target="_blank" rel="noopener noreferrer">차트 확대</a></div><div class="chart-pane"><div class="chart-label">Dude-VIX</div><a href="https://dudelytics.com/dpmi/" aria-label="Dudelytics DPMI"><div class="plot-crop"><img src="/assets/images/2026-12-26/06-dvix.jpg" width="1120" height="438" alt="12월 19일부터 26일까지의 Dude-VIX: 6시간 평균 추이; 여러 차례 변동성이 확대되었으며, 최근 33.5포인트를 기록했습니다." loading="lazy" decoding="async"></div></a><a class="hl-enlarge" href="https://headlight.dudelytics.com/assets/images/2026-12-26/06-dvix.jpg" target="_blank" rel="noopener noreferrer">차트 확대</a></div></div><figcaption>DPMI Family의 7일간 차트 · 2026년 12월 19일~26일, 07:52 UTC(08:52 CET)까지. Dude-VIX 곡선은 관측된 측정 지점의 6시간 평균값을 나타냅니다. 이 차트는 본문에서 앞서 소개된 아침 비교 내용을 별도의 이동 시간 창을 통해 보완합니다. 출처: <a href="https://dudelytics.com/dpmi/">Dudelytics</a>.</figcaption></figure>
+<p class="hl-copy">광범위한 회복은 이런 모습이 아니다. 주가는 일부에서만 반등하고 있는 반면, 시장 신뢰도는 이미 다시 위축되고 있다.</p>
 <div class="hl-flow-section">
 <h3 id="millionen-dollar-unter-dem-weihnachtsbaum">크리스마스 트리 아래에 놓인 2억 8,200만 달러</h3>
 <figure class="hl-chart hl-chart-flow hl-chart-right">
