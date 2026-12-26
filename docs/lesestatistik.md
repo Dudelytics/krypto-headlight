@@ -7,7 +7,7 @@ permalink: /lesestatistik/
 
 # Datenschutz und Lesestatistik
 
-Stand: 31. Oktober 2026. Diese Ergänzung gilt für das Krypto-Headlight unter headlight.dudelytics.com. Verantwortlich ist Axel Lämmle, Sternstraße 10, 82256 Fürstenfeldbruck; Kontakt: webmaster@dudelytics.com. Weitere Informationen zu deinen Rechten und Kontaktmöglichkeiten enthält die [allgemeine Datenschutzerklärung](https://dudelytics.com/datenschutz/).
+Stand: 26. Dezember 2026. Diese Ergänzung gilt für das Krypto-Headlight unter headlight.dudelytics.com. Verantwortlich ist Axel Lämmle, Sternstraße 10, 82256 Fürstenfeldbruck; Kontakt: webmaster@dudelytics.com. Weitere Informationen zu deinen Rechten und Kontaktmöglichkeiten enthält die [allgemeine Datenschutzerklärung](https://dudelytics.com/datenschutz/).
 
 ## Deine Entscheidung
 
@@ -39,7 +39,7 @@ Die Headlight-Seiten werden über GitHub Pages ausgeliefert. Dabei verarbeitet G
 
 ## Krypto-Headlight per E-Mail
 
-Das kostenlose E-Mail-Abo ist freiwillig und unabhängig vom Lesen der Website. Für Deutsch und Englisch gibt es jeweils eine eigene Anmeldung, Bestätigungsmail und Empfängerliste. Die Anmeldung für eine Sprache meldet dich nicht automatisch für die andere an. Für Anmeldung, Bestätigung, Versand und Abmeldung verwenden wir Brevo. Im Anmeldeformular fragen wir nur deine E-Mail-Adresse und deine Einwilligung ab. Dabei handelt es sich um personenbezogene Daten; die Aussagen zur datensparsamen Lesestatistik ersetzen diese gesonderten Hinweise nicht.
+Das kostenlose E-Mail-Abo ist freiwillig und unabhängig vom Lesen der Website. Das Abo gibt es auf Deutsch, Englisch, Spanisch (Lateinamerika), Portugiesisch (Brasilien), Französisch und Koreanisch. Jede Sprache hat ein eigenes Anmeldeformular und eine eigene Empfängerliste. Deutsch und Englisch nutzen ihre jeweilige Bestätigungsmail, die vier neuen Sprachen eine mehrsprachige Bestätigungsmail. Die Anmeldung für eine Sprache meldet dich nicht automatisch für eine andere an. Für Anmeldung, Bestätigung, Versand und Abmeldung verwenden wir Brevo. Im Anmeldeformular fragen wir nur deine E-Mail-Adresse und deine Einwilligung ab. Dabei handelt es sich um personenbezogene Daten; die Aussagen zur datensparsamen Lesestatistik ersetzen diese gesonderten Hinweise nicht.
 
 Nach der Anmeldung erhältst du eine Bestätigungsmail. Erst wenn du deren Link anklickst, wird deine Adresse in die Headlight-Versandliste aufgenommen. Wir verwenden sie für die neuen Headlight-Ausgaben. Du kannst deine Einwilligung jederzeit für die Zukunft über den Abmeldelink in jeder Ausgabe oder per Nachricht an webmaster@dudelytics.com widerrufen.
 

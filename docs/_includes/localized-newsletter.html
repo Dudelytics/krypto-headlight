@@ -1,0 +1,8 @@
+{% assign newsletter = site.data.headlight_newsletter_localized[page.lang] %}
+{% if newsletter.signup_url and newsletter.signup_url != '' %}
+{% if include.placement == 'intro' %}
+<aside class="card newsletter-intro" aria-label="{{ newsletter.button | escape }}"><div><p class="newsletter-intro-title">{{ newsletter.title | escape }}</p><p>{{ newsletter.description | escape }}</p></div><a class="button" href="{{ newsletter.signup_url | escape }}">{{ newsletter.button | escape }}</a></aside>
+{% else %}
+<section class="card" aria-labelledby="newsletter-title"><h2 id="newsletter-title">{{ newsletter.title | escape }}</h2><p>{{ newsletter.description | escape }}</p><a class="button" href="{{ newsletter.signup_url | escape }}">{{ newsletter.button | escape }}</a><p class="small">{{ newsletter.hint | escape }} <a href="{{ '/en/privacy/' | relative_url }}">{{ newsletter.privacy | escape }}</a></p></section>
+{% endif %}
+{% endif %}

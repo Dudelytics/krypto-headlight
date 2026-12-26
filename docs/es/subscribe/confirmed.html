@@ -1,0 +1,8 @@
+---
+lang: es
+layout: localized
+title: "¡Suscripción confirmada!"
+permalink: /es/subscribe/confirmed/
+---
+{% assign newsletter = site.data.headlight_newsletter_localized[page.lang] %}
+<article class="card"><h1>{{ newsletter.confirmed_title | escape }}</h1><p>{{ newsletter.confirmed_text | escape }}</p><p><a class="button" href="{{ '/es/' | relative_url }}">{{ newsletter.back | escape }}</a></p></article>

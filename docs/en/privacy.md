@@ -7,11 +7,11 @@ translation_url: /lesestatistik/
 ---
 # Privacy and readership statistics
 
-Updated: 14 November 2026. This supplement applies to Crypto-Headlight at headlight.dudelytics.com. The controller is Axel Lämmle, Sternstraße 10, 82256 Fürstenfeldbruck, Germany; contact: webmaster@dudelytics.com. The [general privacy notice](https://dudelytics.com/datenschutz/) provides further information on your rights and contact options. This page is the English translation of the corresponding German Headlight notice.
+Updated: 26 December 2026. This supplement applies to Crypto-Headlight at headlight.dudelytics.com. The controller is Axel Lämmle, Sternstraße 10, 82256 Fürstenfeldbruck, Germany; contact: webmaster@dudelytics.com. The [general privacy notice](https://dudelytics.com/datenschutz/) provides further information on your rights and contact options. This page is the English translation of the corresponding German Headlight notice.
 
 ## Your choice
 
-Readership statistics are enabled by default and start automatically when JavaScript is available and no opt-out or privacy signal prevents measurement. You can disable them under “Manage readership statistics” in the footer. We store only your opt-out decision in local browser storage, without an individual identifier. It applies to this website in this browser, across both language editions and after reloading, until you enable measurement again or clear browser storage. If browser storage is blocked, disabling measurement applies only to the current page view. Data already transmitted is not deleted retrospectively. We respect Do Not Track and Global Privacy Control. Reading is possible independently of measurement.
+Readership statistics are enabled by default and start automatically when JavaScript is available and no opt-out or privacy signal prevents measurement. You can disable them under “Manage readership statistics” in the footer. We store only your opt-out decision in local browser storage, without an individual identifier. It applies to this website in this browser, across all language editions and after reloading, until you enable measurement again or clear browser storage. If browser storage is blocked, disabling measurement applies only to the current page view. Data already transmitted is not deleted retrospectively. We respect Do Not Track and Global Privacy Control. Reading is possible independently of measurement.
 
 ## Purpose and measurements
 
@@ -39,7 +39,7 @@ Headlight pages are served through GitHub Pages. GitHub processes necessary conn
 
 ## Crypto-Headlight by email
 
-The free email subscription is optional and independent of reading the website. We use Brevo for signup, confirmation, delivery and unsubscribe handling. The signup form asks only for your email address and consent. This is personal data; statements about data-minimising readership statistics do not replace these separate notices. The English edition has its own signup form, English confirmation email and recipient list. The German newsletter has a separate list. Signing up for either language does not automatically subscribe you to the other.
+The free email subscription is optional and independent of reading the website. We use Brevo for signup, confirmation, delivery and unsubscribe handling. The signup form asks only for your email address and consent. This is personal data; statements about data-minimising readership statistics do not replace these separate notices. The newsletter is offered in German, English, Spanish (Latin America), Portuguese (Brazil), French and Korean. Each language has its own signup form and recipient list. German and English use their respective confirmation emails; the four additional languages use a multilingual confirmation email. Signing up for one language does not automatically subscribe you to another.
 
 After signing up, you receive a confirmation email. Your address is added to the Headlight mailing list only after you select the confirmation link. We use it to send new editions. You can withdraw your consent for the future at any time using the unsubscribe link in each edition or by contacting webmaster@dudelytics.com.
 

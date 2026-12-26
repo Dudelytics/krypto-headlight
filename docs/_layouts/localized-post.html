@@ -1,4 +1,4 @@
 ---
 layout: localized
 ---
-{% assign L = site.data.headlight_languages[page.lang] %}<article><p class="eyebrow">{{ L.briefing | escape }} · {{ page.date | date: "%d.%m.%Y" }}</p><h1>{{ page.title | escape }}</h1><div class="prose">{{ content }}</div>{% include localized-discussion.html issue=page %}</article>
+{% assign L = site.data.headlight_languages[page.lang] %}<article><p class="eyebrow">{{ L.briefing | escape }} · {{ page.date | date: "%d.%m.%Y" }}</p><h1>{{ page.title | escape }}</h1>{% include localized-newsletter.html placement="intro" %}<div class="prose">{{ content }}</div>{% include localized-discussion.html issue=page %}{% include localized-newsletter.html placement="footer" %}</article>

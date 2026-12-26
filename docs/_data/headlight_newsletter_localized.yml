@@ -1,0 +1,43 @@
+es:
+  signup_url: "https://d28e7737.sibforms.com/serve/MUIFAP1F9jVoy2n9tN66D98pTe9m-ycGB0cymBJbdE7_pKX1Ti5sEGDLM-eOqdkdnIyzkIpSs8SnHlafK-nqKekBMbhR4TVnlqNC0fhoA8KB3qAZeVnDdgWJ1tF1az0rArZUAPcbz9q80QJ-vc_ZbPNnMepnvSk0W12uPFaEZWtsdKgXBflnUg7CmWgO4QVILMb5wd4Q4FOw_PanGw=="
+  title: "Tu sábado. Tu Headlight."
+  description: "Nuestros datos de mercado, las historias clave y lo bueno para el final. Recibe cada nueva edición en español, gratis y sin cuenta de Dudelytics."
+  button: "Suscríbete gratis por correo"
+  hint: "Introduce tu correo y confirma mediante el enlace del mensaje. Revisa la carpeta de spam si no llega. Puedes cancelar en cualquier momento. Registro a través de Brevo."
+  confirmed_title: "¡Suscripción confirmada!"
+  confirmed_text: "Gracias por suscribirte al Headlight en español. Recibirás las próximas ediciones por correo."
+  back: "Leer la edición actual"
+  privacy: "Aviso de privacidad (en inglés)"
+
+pt-br:
+  signup_url: "https://d28e7737.sibforms.com/serve/MUIFANYIGYcObgI0JwCzDL_sAy0wZWm64gGdquiX6JDhX_OSdx0GxI30hayKsow1gq33h-ceVTTHQQApZGzK_B963rHnGrd852OOERt8lSZBWOoHDBrxm9WAX0HqU93ictUI5xjsWWN9BAuojsalquTWQroEMi3wlsORJrzs5v4vvnUOb5xWj5vKflAiHWXdPFb4mYuc1YVnuG8b6A=="
+  title: "Seu sábado. Seu Headlight."
+  description: "Nossos dados de mercado, as principais histórias da semana e uma boa notícia para fechar. Receba cada nova edição em português, gratuitamente e sem conta Dudelytics."
+  button: "Assine grátis por e-mail"
+  hint: "Informe seu e-mail e confirme pelo link da mensagem. Confira a pasta de spam se ela não chegar. Cancele quando quiser. Cadastro via Brevo."
+  confirmed_title: "Assinatura confirmada!"
+  confirmed_text: "Obrigado por assinar o Headlight em português. Você receberá as próximas edições por e-mail."
+  back: "Leia a edição atual"
+  privacy: "Aviso de privacidade (em inglês)"
+
+fr:
+  signup_url: "https://d28e7737.sibforms.com/serve/MUIFABcFxd2RNH7f3DVL1p38Dsspl98Zg_YxypLzqyXZw7J-NMU39j9XJmQSWKL1MW0wC1-2-0icSBttqxGDth1m6ILrs7X-s9PAcSqt7o_vpqGyJdqHxyVTXS6u2sueuicfTwRkJbNFLu_lDWHTDcCvZ7e6ZneypSnQCTLJCrgW4olVLrzCbttZLmPT9vmGwuCdybIRtQY6tjb2-g=="
+  title: "Ton samedi. Ton Headlight."
+  description: "Nos données de marché, les grandes histoires de la semaine et la bonne nouvelle pour finir. Reçois chaque nouvelle édition en français, gratuitement et sans compte Dudelytics."
+  button: "Abonne-toi gratuitement par e-mail"
+  hint: "Saisis ton adresse e-mail et confirme via le lien reçu. Vérifie les courriers indésirables si le message n’arrive pas. Désabonnement à tout moment. Inscription via Brevo."
+  confirmed_title: "Abonnement confirmé !"
+  confirmed_text: "Merci de t’être abonné au Headlight en français. Tu recevras les prochaines éditions par e-mail."
+  back: "Lire le dernier numéro"
+  privacy: "Confidentialité (en anglais)"
+
+ko:
+  signup_url: "https://d28e7737.sibforms.com/serve/MUIFAEYXNY6aYOwKM2XdKblBROAPQ1mNK-pcfJct_qBRN8IkEQ3e1BsIqkHWwLNRDDieFt8QLcIf_fk6SnFOzaS749N51SUIqMNafhV5xDhwCCjgS20NIoin2Kpj83Y9SelLyp66yajvvzyE9TD8QDkzsNogf0Bxhav4zbgc6tRP_FPa6yld0qsY6w3YRGkzDBByHLseugfYUN502g=="
+  title: "토요일엔 Headlight."
+  description: "자체 시장 데이터, 한 주의 주요 소식과 마지막 좋은 뉴스까지. Dudelytics 계정 없이 새 한국어판을 이메일로 무료로 받아보세요."
+  button: "무료 이메일 구독"
+  hint: "이메일 주소를 입력하고 확인 메일의 링크를 눌러 주세요. 메일이 오지 않으면 스팸함을 확인하세요. 언제든지 구독을 취소할 수 있습니다. Brevo를 통해 가입합니다."
+  confirmed_title: "구독이 확인되었습니다!"
+  confirmed_text: "한국어 Headlight를 구독해 주셔서 감사합니다. 다음 호부터 이메일로 보내 드립니다."
+  back: "최신호 읽기"
+  privacy: "개인정보 보호 안내 (영어)"
