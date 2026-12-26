@@ -1,14 +1,9 @@
-# Bilingual account reader
+# Multilingual account reader
 
-Target: `/dudelytics-app/headlight/index.php` on STRATO. This is the authenticated account reader, separate from the older public redirect in `deployment/headlight/`.
+Target: `/dudelytics-app/headlight/index.php` on STRATO. This is the authenticated account reader, separate from the public redirect in `deployment/headlight/`.
 
-English route: `/headlight/?page=en%2F`; default follows the account interface language. The explicit `?page=` route selects German even when the surrounding account interface is English. The current edition, archive, about page, charts and language switch are imported from the public Headlight site. Translation links come from the public renderer, so future editions do not require hard-coded dates in PHP.
+Supported report languages: DE, EN, ES, PT-BR, FR and KO. The default follows the released account interface language; an explicit report-language link selects the public report independently of the surrounding interface. Current edition, archive, about, and dated editions use the canonical public Headlight routes. Historical translations of 19 December 2026 remain available at their dated paths. Language switches preserve the current route type and use all six language options.
 
-Authentication and the account CSP remain in place. Images are served through the authenticated same-origin reader, using only the fixed public Headlight asset origin and validated paths. HTML is sanitised, with safe image dimensions, figure captions, table captions and header scopes retained. The report cache has a five-minute lifetime; the image cache holds one item per published asset, not per visit.
+Authentication and the account CSP remain in place. Artwork is served through the authenticated same-origin reader from validated paths on the fixed public Headlight origin. Sanitised HTML preserves figures, captions, table semantics and contents navigation with validated anchors. The report cache has a one-minute lifetime; the image cache holds one item per published asset, not per visit.
 
-The live pre-English file was downloaded and SHA-256 checked before replacement:
-`c117bc83a880ea7ef8a7d515bdab969163b5e476908c0290f473627727432dea`.
-
-Rollback: restore that verified pre-English account file. Revert the bilingual website commit separately if required. Do not overwrite the authenticated account reader with the public redirect component.
-
-Validation: PHP syntax check and routing, sanitisation, image, language-navigation and accessibility regression checks. Public and account rendering must also be checked after the Pages build succeeds.
+Release validation: after each issue, check all six current pages on both public and account surfaces, active language, edition date, matching article language, contents anchors, archive links, and historical access. Verify the reader on a staged authenticated route before replacing the live file. Keep deployment backups in private storage. Do not overwrite the authenticated reader with the public redirect component.
