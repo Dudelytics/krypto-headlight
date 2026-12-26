@@ -2,7 +2,7 @@
 translation_url: /en/
 title: "Die Wochenlage des produktiven Kryptomarkts"
 ---
-{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" %}
+{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" | where_exp: "post", "post.lang != 'es'" | where_exp: "post", "post.lang != 'pt-br'" | where_exp: "post", "post.lang != 'fr'" | where_exp: "post", "post.lang != 'ko'" %}
 {% assign latest = german_posts.first %}
 {% if latest %}
 <article>
@@ -18,5 +18,6 @@ title: "Die Wochenlage des produktiven Kryptomarkts"
 <section class="hero"><p class="eyebrow">Öffentlich · Kostenlos · Jeden Samstag</p><h1>Krypto-Headlight</h1><p class="lead">Die Wochenlage des produktiven Kryptomarkts.</p><p>Die erste Markt-Ausgabe wird nach redaktioneller Prüfung hier veröffentlicht.</p></section>
 {% endif %}
 {% include newsletter.html %}
+
 
 

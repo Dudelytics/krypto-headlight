@@ -1,0 +1,9 @@
+---
+lang: pt-br
+layout: localized
+title: O panorama semanal do mercado produtivo de criptomoedas
+description: Dados originais da Dudelytics, análises claras e os principais acontecimentos
+  da semana no mundo das criptomoedas. Acesso público e gratuito.
+permalink: /pt-br/
+---
+{% assign L = site.data.headlight_languages[page.lang] %}{% assign local_posts = site.posts | where: 'lang', page.lang %}{% assign latest = local_posts.first %}{% if latest %}<article><p class="eyebrow">{{ L.edition | escape }} · {{ latest.date | date: "%d.%m.%Y" }}</p><h1>{{ latest.title | escape }}</h1><div class="prose">{{ latest.content }}</div>{% include localized-discussion.html issue=latest %}</article><p><a href="{{ L.archive_path | relative_url }}">{{ L.earlier | escape }} →</a></p>{% else %}<section class="hero"><h1>Dudelytics Crypto-Headlight</h1><p>{{ L.no_editions | escape }}</p></section>{% endif %}

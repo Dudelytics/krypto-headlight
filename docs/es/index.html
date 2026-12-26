@@ -1,0 +1,9 @@
+---
+lang: es
+layout: localized
+title: La situación semanal del mercado productivo de las criptomonedas
+description: Datos originales de Dudelytics, análisis claros y las principales novedades
+  de la semana en el mundo de las criptomonedas. Público y gratuito.
+permalink: /es/
+---
+{% assign L = site.data.headlight_languages[page.lang] %}{% assign local_posts = site.posts | where: 'lang', page.lang %}{% assign latest = local_posts.first %}{% if latest %}<article><p class="eyebrow">{{ L.edition | escape }} · {{ latest.date | date: "%d.%m.%Y" }}</p><h1>{{ latest.title | escape }}</h1><div class="prose">{{ latest.content }}</div>{% include localized-discussion.html issue=latest %}</article><p><a href="{{ L.archive_path | relative_url }}">{{ L.earlier | escape }} →</a></p>{% else %}<section class="hero"><h1>Dudelytics Crypto-Headlight</h1><p>{{ L.no_editions | escape }}</p></section>{% endif %}

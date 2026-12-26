@@ -1,0 +1,279 @@
+de:
+  name: DE
+  strap: Die Wochenlage des produktiven Kryptomarkts
+  description: Originale Dudelytics-Daten, klare Analyse und die wichtigsten Krypto-Entwicklungen
+    der Woche. Öffentlich und kostenlos.
+  latest: Aktuell
+  archive: Archiv
+  about: Über den Bericht
+  home_label: Zur Dudelytics-Hauptseite
+  skip: Direkt zum Inhalt
+  main_nav: Hauptnavigation
+  language: Sprache
+  edition: Aktuelle Ausgabe
+  briefing: Wochenlage
+  earlier: Frühere Ausgaben im Archiv
+  archive_title: Ausgabenarchiv
+  archive_desc: Alle veröffentlichten Ausgaben bleiben unter ihrer eigenen Adresse
+    verfügbar.
+  no_editions: Noch keine Ausgabe veröffentlicht.
+  discussion_title: Fragen, Kritik und Gegenbelege
+  discussion_desc: Diskutiere diese Ausgabe auf GitHub. Lesen ist ohne Anmeldung möglich;
+    zum Kommentieren brauchst du ein GitHub-Konto. Bitte keine privaten Daten oder
+    Zugangsdaten posten.
+  discussion_link: Zur Diskussion dieser Ausgabe
+  motto: Dudelytics · Daten verstehen. Quellen sehen. Entscheidungen selbst treffen.
+  legal: Impressum
+  privacy: Datenschutz & Lesestatistik
+  licences: Lizenzen
+  disclaimer: Keine Anlageberatung. CoinGecko ist Rohdatenanbieter, nicht Herausgeber
+    oder Sponsor. Diese Berichtsseite wird bei GitHub Pages gehostet.
+  statistics: Lesestatistik verwalten
+  statistics_desc: Wir erfassen keine Namen oder E-Mail-Adressen. Die Statistik läuft
+    ohne Tracking-Cookies. Umami misst Seitenaufrufe und Nutzung; du kannst die Messung
+    jederzeit ausschalten.
+  measurement_on: Messung einschalten
+  measurement_off: Messung ausschalten
+  statistics_status: Die Lesestatistik ist standardmäßig eingeschaltet. Zur Erfassung
+    ist JavaScript erforderlich.
+  free_read: Kostenlos und öffentlich lesen
+  about_desc: Die Berichte untersuchen den produktiven Kryptomarkt anhand eigener
+    Dudelytics-Daten, öffentlich nachvollziehbarer Quellen und redaktioneller Analysen.
+    Herausgeber ist Dudelytics.
+  home_path: /
+  archive_path: /archiv/
+  about_path: /ueber/
+  privacy_path: /lesestatistik/
+  feed_path: /feed.xml
+en:
+  name: EN
+  strap: Weekly Overview of the Productive Crypto Market
+  description: Original Dudelytics data, clear analysis, and the week's top crypto
+    developments. Public and free.
+  latest: Current
+  archive: Archive
+  about: About the Report
+  home_label: Go to the Dudelytics Home Page
+  skip: Skip to content
+  main_nav: Main Navigation
+  language: Language
+  edition: Current Issue
+  briefing: Weekly Report
+  earlier: Previous issues in the archive
+  archive_title: Issue Archive
+  archive_desc: All published issues remain available at their own URLs.
+  no_editions: No issue has been published yet.
+  discussion_title: Questions, Criticism, and Counterevidence
+  discussion_desc: Discuss this issue on GitHub. You can read it without signing in;
+    to comment, you'll need a GitHub account. Please do not post any personal information
+    or login credentials.
+  discussion_link: Discussion of this issue
+  motto: Dudelytics · Understand data. See sources. Make your own decisions.
+  legal: Legal Notice
+  privacy: Privacy Policy & Site Statistics
+  licences: Licenses
+  disclaimer: This is not investment advice. CoinGecko is a raw data provider, not
+    a publisher or sponsor. This report page is hosted on GitHub Pages.
+  statistics: Manage Reading Statistics
+  statistics_desc: We do not collect names or email addresses. The statistics are
+    tracked without tracking cookies. Umami measures page views and usage; you can
+    disable this tracking at any time.
+  measurement_on: Turn on measurement
+  measurement_off: Turn off measurement
+  statistics_status: Reading statistics are enabled by default. JavaScript is required
+    for tracking.
+  free_read: Read for free and publicly
+  about_desc: The reports examine the productive crypto market using Dudelytics' own
+    data, publicly available sources, and editorial analysis. Dudelytics is the publisher.
+  home_path: /en/
+  archive_path: /en/archive/
+  about_path: /en/about/
+  privacy_path: /en/privacy/
+  feed_path: /en/feed.xml
+es:
+  name: ES
+  strap: La situación semanal del mercado productivo de las criptomonedas
+  description: Datos originales de Dudelytics, análisis claros y las principales novedades
+    de la semana en el mundo de las criptomonedas. Público y gratuito.
+  latest: Actualidad
+  archive: Archivo
+  about: Acerca del informe
+  home_label: Ir a la página principal de Dudelytics
+  skip: Ir directamente al contenido
+  main_nav: Navegación principal
+  language: Idioma
+  edition: Último número
+  briefing: Situación semanal
+  earlier: Números anteriores en el archivo
+  archive_title: Archivo de números anteriores
+  archive_desc: Todos los números publicados seguirán estando disponibles en su propia
+    dirección.
+  no_editions: Aún no se ha publicado ningún número.
+  discussion_title: Preguntas, críticas y argumentos en contra
+  discussion_desc: Comenta esta publicación en GitHub. Se puede leer sin necesidad
+    de registrarse; para comentar, necesitas una cuenta de GitHub. Por favor, no publiques
+    datos personales ni credenciales de acceso.
+  discussion_link: Debates de Headlight
+  motto: Dudelytics · Entender los datos. Ver las fuentes. Tomar decisiones por uno
+    mismo.
+  legal: Aviso legal
+  privacy: Protección de datos y estadísticas de visitas
+  licences: Licencias
+  disclaimer: No constituye asesoramiento de inversión. CoinGecko es un proveedor
+    de datos brutos, no un editor ni un patrocinador. Esta página de informes está
+    alojada en GitHub Pages.
+  statistics: Gestionar las estadísticas de lectura
+  statistics_desc: No recopilamos nombres ni direcciones de correo electrónico. Las
+    estadísticas se generan sin cookies de seguimiento. Umami mide las visitas a las
+    páginas y el uso; puedes desactivar esta medición en cualquier momento.
+  measurement_on: Activar la medición
+  measurement_off: Desactivar la medición
+  statistics_status: Las estadísticas de lectura están activadas de forma predeterminada.
+    Para su registro es necesario JavaScript.
+  free_read: Leer de forma gratuita y pública
+  about_desc: Los informes analizan el mercado productivo de las criptomonedas a partir
+    de datos propios de Dudelytics, fuentes de acceso público y análisis editoriales.
+    El editor es Dudelytics.
+  home_path: /es/
+  archive_path: /es/archive/
+  about_path: /es/about/
+  privacy_path: /en/privacy/
+  feed_path: /es/feed.xml
+pt-br:
+  name: PT-BR
+  strap: O panorama semanal do mercado produtivo de criptomoedas
+  description: Dados originais da Dudelytics, análises claras e os principais acontecimentos
+    da semana no mundo das criptomoedas. Acesso público e gratuito.
+  latest: Atual
+  archive: Arquivo
+  about: Sobre o relatório
+  home_label: Para a página principal do Dudelytics
+  skip: Ir diretamente para o conteúdo
+  main_nav: Navegação principal
+  language: Idioma
+  edition: Edição atual
+  briefing: Situação semanal
+  earlier: Edições anteriores no arquivo
+  archive_title: Arquivo de edições
+  archive_desc: Todas as edições publicadas continuam disponíveis em seus respectivos
+    endereços.
+  no_editions: Ainda não foi publicada nenhuma edição.
+  discussion_title: Perguntas, críticas e evidências contrárias
+  discussion_desc: Discuta esta edição no GitHub. É possível ler sem precisar se cadastrar;
+    para comentar, você precisa de uma conta no GitHub. Por favor, não publique dados
+    pessoais nem credenciais de acesso.
+  discussion_link: Discussões do Headlight
+  motto: Dudelytics · Entender os dados. Ver as fontes. Tomar decisões por conta própria.
+  legal: Notas legais
+  privacy: Proteção de Dados e Estatísticas de Acesso
+  licences: Licenças
+  disclaimer: Não se trata de orientação de investimento. O CoinGecko é um provedor
+    de dados brutos, não um editor ou patrocinador. Esta página de relatório está
+    hospedada no GitHub Pages.
+  statistics: Gerenciar estatísticas de leitura
+  statistics_desc: Não coletamos nomes nem endereços de e-mail. As estatísticas são
+    geradas sem o uso de cookies de rastreamento. O Umami mede as visualizações de
+    página e o uso; você pode desativar essa medição a qualquer momento.
+  measurement_on: Ativar medição
+  measurement_off: Desativar a medição
+  statistics_status: As estatísticas de leitura estão ativadas por padrão. É necessário
+    ter o JavaScript habilitado para o registro dos dados.
+  free_read: Leitura gratuita e aberta ao público
+  about_desc: Os relatórios analisam o mercado produtivo de criptomoedas com base
+    em dados próprios da Dudelytics, fontes publicamente acessíveis e análises editoriais.
+    O editor é a Dudelytics.
+  home_path: /pt-br/
+  archive_path: /pt-br/archive/
+  about_path: /pt-br/about/
+  privacy_path: /en/privacy/
+  feed_path: /pt-br/feed.xml
+fr:
+  name: FR
+  strap: Le point hebdomadaire sur le marché productif des cryptomonnaies
+  description: Données originales de Dudelytics, une analyse claire et les principales
+    actualités de la semaine dans le domaine des cryptomonnaies. Accessible à tous
+    et gratuit.
+  latest: Actualités
+  archive: Archives
+  about: À propos du rapport
+  home_label: Retour à la page d'accueil de Dudelytics
+  skip: Aller directement au contenu
+  main_nav: Navigation principale
+  language: Langue
+  edition: Dernier numéro
+  briefing: Situation hebdomadaire
+  earlier: Anciens numéros dans les archives
+  archive_title: Archives des numéros
+  archive_desc: Tous les numéros publiés restent accessibles à leur adresse respective.
+  no_editions: Aucun numéro n'a encore été publié.
+  discussion_title: Questions, critiques et contre-arguments
+  discussion_desc: Discutez de cette publication sur GitHub. La lecture est possible
+    sans inscription ; pour poster un commentaire, vous devez disposer d'un compte
+    GitHub. Veuillez ne pas publier de données personnelles ni d'identifiants de connexion.
+  discussion_link: Discussions du Headlight
+  motto: Dudelytics · Comprendre les données. Voir les sources. Prendre soi-même les
+    décisions.
+  legal: Mentions légales
+  privacy: Confidentialité et statistiques de lecture
+  licences: Licences
+  disclaimer: Ce contenu ne constitue pas un conseil en investissement. CoinGecko
+    est un fournisseur de données brutes, et non un éditeur ou un sponsor. Cette page
+    de rapport est hébergée sur GitHub Pages.
+  statistics: Gérer les statistiques de lecture
+  statistics_desc: Nous ne collectons ni noms ni adresses e-mail. Les statistiques
+    sont établies sans cookies de suivi. Umami mesure le nombre de pages vues et l'utilisation
+    du site ; tu peux désactiver cette fonctionnalité à tout moment.
+  measurement_on: Activer la mesure
+  measurement_off: Désactiver la mesure
+  statistics_status: Les statistiques de lecture sont activées par défaut. JavaScript
+    est nécessaire pour leur enregistrement.
+  free_read: Lire gratuitement et en accès libre
+  about_desc: Ces rapports examinent le marché des cryptomonnaies en s'appuyant sur
+    les données propres à Dudelytics, sur des sources publiques vérifiables et sur
+    des analyses rédactionnelles. Ils sont publiés par Dudelytics.
+  home_path: /fr/
+  archive_path: /fr/archive/
+  about_path: /fr/about/
+  privacy_path: /en/privacy/
+  feed_path: /fr/feed.xml
+ko:
+  name: KO
+  strap: 생산적 암호화폐 시장의 주간 동향
+  description: Dudelytics의 독점 데이터, 명확한 분석, 그리고 이번 주 주요 암호화폐 동향. 누구나 무료로 확인할 수 있습니다.
+  latest: 최신 소식
+  archive: 아카이브
+  about: 보고서 소개
+  home_label: Dudelytics 메인 페이지로 이동
+  skip: 본문으로 바로 이동
+  main_nav: 메인 메뉴
+  language: 언어
+  edition: 최신호
+  briefing: 주간 현황
+  earlier: 아카이브에 있는 과거 호
+  archive_title: 발행물 아카이브
+  archive_desc: 발행된 모든 호는 각각의 주소에서 계속 확인할 수 있습니다.
+  no_editions: 아직 발행된 호가 없습니다.
+  discussion_title: 질문, 비판 및 반증 자료
+  discussion_desc: GitHub에서 이 이슈에 대해 토론해 주세요. 로그인 없이도 글을 읽을 수 있지만, 댓글을 달려면 GitHub
+    계정이 필요합니다. 개인 정보나 로그인 정보를 게시하지 말아 주세요.
+  discussion_link: 헤드라이트 토론
+  motto: Dudelytics · 데이터를 이해하고, 출처를 파악하며, 스스로 의사결정을 내립니다.
+  legal: 사이트 정보
+  privacy: 개인정보 보호 및 방문 통계
+  licences: 라이선스
+  disclaimer: 투자 조언이 아닙니다. CoinGecko는 원시 데이터 제공업체일 뿐, 발행자나 후원사가 아닙니다. 이 보고서 페이지는 GitHub
+    Pages에서 호스팅됩니다.
+  statistics: 읽기 통계 관리
+  statistics_desc: 저희는 이름이나 이메일 주소를 수집하지 않습니다. 통계는 추적 쿠키 없이 수집됩니다. Umami는 페이지 조회수와
+    이용 현황을 측정하며, 사용자는 언제든지 이 측정 기능을 비활성화할 수 있습니다.
+  measurement_on: 측정 시작
+  measurement_off: 측정 끄기
+  statistics_status: 조회수 통계는 기본적으로 활성화되어 있습니다. 통계 수집을 위해서는 JavaScript가 필요합니다.
+  free_read: 무료로 공개 열람하기
+  about_desc: 이 보고서는 Dudelytics의 자체 데이터, 공개적으로 확인 가능한 출처 및 편집부 분석을 바탕으로 생산적 암호화폐 시장을
+    조사합니다. 발행사는 Dudelytics입니다.
+  home_path: /ko/
+  archive_path: /ko/archive/
+  about_path: /ko/about/
+  privacy_path: /en/privacy/
+  feed_path: /ko/feed.xml

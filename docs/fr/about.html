@@ -1,0 +1,10 @@
+---
+lang: fr
+layout: localized
+title: À propos du rapport
+description: Données originales de Dudelytics, une analyse claire et les principales
+  actualités de la semaine dans le domaine des cryptomonnaies. Accessible à tous et
+  gratuit.
+permalink: /fr/about/
+---
+{% assign L = site.data.headlight_languages[page.lang] %}<h1>{{ L.about | escape }}</h1><p>{{ L.about_desc | escape }}</p><p>{{ L.description | escape }}</p><p><a href="{{ L.home_path | relative_url }}">{{ L.free_read | escape }} →</a></p><p><a href="https://github.com/Dudelytics/krypto-headlight">GitHub</a> · <a href="https://dudelytics.com/en/research/">Research Hub</a></p>

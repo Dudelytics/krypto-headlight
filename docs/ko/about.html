@@ -1,0 +1,8 @@
+---
+lang: ko
+layout: localized
+title: 보고서 소개
+description: Dudelytics의 독점 데이터, 명확한 분석, 그리고 이번 주 주요 암호화폐 동향. 누구나 무료로 확인할 수 있습니다.
+permalink: /ko/about/
+---
+{% assign L = site.data.headlight_languages[page.lang] %}<h1>{{ L.about | escape }}</h1><p>{{ L.about_desc | escape }}</p><p>{{ L.description | escape }}</p><p><a href="{{ L.home_path | relative_url }}">{{ L.free_read | escape }} →</a></p><p><a href="https://github.com/Dudelytics/krypto-headlight">GitHub</a> · <a href="https://dudelytics.com/en/research/">Research Hub</a></p>

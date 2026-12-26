@@ -7,8 +7,8 @@
 <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site_title | escape }}</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-{% if page.translation_url %}<link rel="alternate" hreflang="de" href="{{ de_url | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">{% endif %}
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=headlight-20261212b">
+{% if page.translation_key %}{% assign alternate_editions = site.posts | where: 'translation_key', page.translation_key %}{% for edition in alternate_editions %}<link rel="alternate" hreflang="{{ edition.lang }}" href="{{ edition.url | absolute_url }}">{% endfor %}{% elsif page.translation_url %}<link rel="alternate" hreflang="de" href="{{ de_url | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">{% endif %}
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=headlight-20261226">
 <link rel="alternate" type="application/atom+xml" title="{{ site_title | escape }}" href="{{ feed_path | absolute_url }}">
 <meta name="theme-color" content="#F7F3ED">
 </head>
@@ -21,7 +21,7 @@
 {% if nav_newsletter.enabled and nav_newsletter.signup_url != "" %}
 <nav aria-label="{% if is_en %}Email subscription{% else %}E-Mail-Abo{% endif %}"><a class="newsletter-nav" href="{{ nav_newsletter.signup_url | escape }}">{% if is_en %}Subscribe free{% else %}Kostenlos abonnieren{% endif %}</a></nav>
 {% endif %}
-<nav class="language-switch" aria-label="{% if is_en %}Language{% else %}Sprache{% endif %}"><a href="{{ de_url | relative_url }}" lang="de" hreflang="de"{% unless is_en %} aria-current="page"{% endunless %}>DE</a><a href="{{ en_url | relative_url }}" lang="en" hreflang="en"{% if is_en %} aria-current="page"{% endif %}>EN</a></nav>
+{% include headlight-language-switch.html %}
 </div></div></header>
 <main id="inhalt">{{ content }}</main>
 <footer class="site-footer"><div class="footer-inner"><p>{% if is_en %}Dudelytics · Understand the data. See the sources. Decide for yourself.{% else %}Dudelytics · Daten verstehen. Quellen sehen. Entscheidungen selbst treffen.{% endif %}</p>
@@ -39,4 +39,5 @@
 {% endif %}
 </div></footer>
 </body></html>
+
 

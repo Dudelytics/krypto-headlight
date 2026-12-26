@@ -1,0 +1,1 @@
+{% assign I = include.issue %}<section class="card" aria-labelledby="kommentare"><h2 id="kommentare">{{ L.discussion_title | escape }}</h2><p>{{ L.discussion_desc | escape }}</p><a class="button" href="{{ I.discussion_url | default: 'https://github.com/Dudelytics/krypto-headlight/discussions' | escape }}">{{ L.discussion_link | escape }}</a></section>

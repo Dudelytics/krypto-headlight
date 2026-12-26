@@ -4,6 +4,7 @@ title: "Ausgabenarchiv"
 permalink: /archiv/
 ---
 <h1>Ausgabenarchiv</h1><p>Jede veröffentlichte Ausgabe bleibt unter ihrer eigenen Adresse erreichbar. Korrekturen werden in der betreffenden Ausgabe ausgewiesen.</p>
-{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" %}
+{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" | where_exp: "post", "post.lang != 'es'" | where_exp: "post", "post.lang != 'pt-br'" | where_exp: "post", "post.lang != 'fr'" | where_exp: "post", "post.lang != 'ko'" %}
 {% if german_posts.size > 0 %}<ul class="archive">{% for post in german_posts %}<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d.%m.%Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><p>{{ post.description | escape }}</p></li>{% endfor %}</ul>{% else %}<p>Noch keine Markt-Ausgabe veröffentlicht.</p>{% endif %}
+
 

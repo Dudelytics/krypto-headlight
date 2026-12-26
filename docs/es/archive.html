@@ -1,0 +1,9 @@
+---
+lang: es
+layout: localized
+title: Archivo de números anteriores
+description: Todos los números publicados seguirán estando disponibles en su propia
+  dirección.
+permalink: /es/archive/
+---
+{% assign L = site.data.headlight_languages[page.lang] %}<h1>{{ L.archive_title | escape }}</h1><p>{{ L.archive_desc | escape }}</p>{% assign local_posts = site.posts | where: 'lang', page.lang %}{% if local_posts.size > 0 %}<ul class="archive">{% for post in local_posts %}<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d.%m.%Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><p>{{ post.description | escape }}</p></li>{% endfor %}</ul>{% else %}<p>{{ L.no_editions | escape }}</p>{% endif %}

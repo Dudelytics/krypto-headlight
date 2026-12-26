@@ -1,0 +1,9 @@
+{% assign active_lang = page.lang | default: 'de' %}
+<nav class="language-switch" aria-label="{{ site.data.headlight_languages[active_lang].language | escape }}">
+{% for language in site.data.headlight_languages %}{% assign code = language[0] %}{% assign info = language[1] %}{% assign target = info.home_path %}
+{% if page.translation_key %}{% assign localized = site.posts | where: 'translation_key', page.translation_key | where: 'lang', code | first %}{% if localized %}{% assign target = localized.url %}{% endif %}
+{% elsif page.url contains '/ausgaben/' or page.url contains '/editions/' %}{% if code == active_lang %}{% assign target = page.url %}{% elsif code == 'de' or code == 'en' %}{% assign target = page.translation_url | default: info.home_path %}{% endif %}
+{% elsif page.url contains 'archive/' or page.url contains 'archiv/' %}{% assign target = info.archive_path %}
+{% elsif page.url contains 'about/' or page.url contains 'ueber/' %}{% assign target = info.about_path %}{% endif %}
+<a href="{{ target | absolute_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if code == active_lang %} aria-current="page"{% endif %}>{{ info.name }}</a>{% endfor %}
+</nav>
