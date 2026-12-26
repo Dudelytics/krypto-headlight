@@ -3,15 +3,24 @@ declare(strict_types=1);
 define('DUDE_PAGE_EXTRA_CSS', '/assets/css/headlight-r1.css?v=20261010-r1');
 require dirname(__DIR__, 2) . '/private/dudelytics-app/page.php';
 $user = dude_require_user();
-$english = dude_page_language() !== 'de';
+$profileLanguage = dude_page_language();
+$english = $profileLanguage !== 'de';
+$spanish = $profileLanguage === 'es';
+$french = $profileLanguage === 'fr' && dude_i18n_fr_account_released($user);
+$korean = $profileLanguage === 'ko' && dude_i18n_ko_account_released($user);
+$portuguese = in_array($profileLanguage, ['pt-br','pt-BR','pt'], true);
 if (session_status() === PHP_SESSION_ACTIVE) session_write_close();
 
 function hl_escape(mixed $value): string {
     return htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 function hl_route(string $path): ?string {
-    if (in_array($path, ['', 'archiv/', 'ueber/', 'en/', 'en/archive/', 'en/about/', 'en/privacy/'], true)) return $path;
-    if (preg_match('~^(?:ausgaben|en/editions)/\d{4}-\d{2}-\d{2}/$~D', $path)) return $path;
+    $aliases = ['es/archivo/'=>'es/archive/', 'es/acerca/'=>'es/about/', 'pt-br/arquivo/'=>'pt-br/archive/', 'pt-br/sobre/'=>'pt-br/about/', 'fr/archives/'=>'fr/archive/', 'fr/a-propos/'=>'fr/about/'];
+    $path = $aliases[$path] ?? $path;
+    $path = str_replace(['es/ediciones/', 'pt-br/edicoes/'], ['es/editions/', 'pt-br/editions/'], $path);
+    if (in_array($path, ['', 'archiv/', 'ueber/', 'en/privacy/'], true)) return $path;
+    if (preg_match('~^(?:en|es|pt-br|fr|ko)/(?:archive/|about/)?$~D', $path)) return $path;
+    if (preg_match('~^(?:ausgaben|(?:en|es|pt-br|fr|ko)/editions)/[0-9]{4}-[0-9]{2}-[0-9]{2}/$~D', $path)) return $path;
     return null;
 }
 function hl_link(string $href): ?array {
@@ -23,7 +32,7 @@ function hl_link(string $href): ?array {
     if ($host === 'dudelytics.github.io' || $host === 'headlight.dudelytics.com' || ($host === '' && (str_starts_with($path, '/krypto-headlight/') || str_starts_with($path, '/')))) {
         if ($host === 'dudelytics.github.io' && !str_starts_with($path, '/krypto-headlight/')) return null;
         $rel = str_starts_with($path, '/krypto-headlight/') ? substr($path, strlen('/krypto-headlight/')) : ltrim($path, '/');
-        if (hl_route($rel) !== null) return [dude_page_href('/headlight/' . ('?page=' . rawurlencode($rel))) . (isset($u['fragment']) ? '#' . rawurlencode($u['fragment']) : ''), false];
+        if (($route = hl_route($rel)) !== null) return [dude_page_href('/headlight/' . ('?page=' . rawurlencode($route))) . (isset($u['fragment']) ? '#' . rawurlencode($u['fragment']) : ''), false];
         if (($u['scheme'] ?? '') === 'https') return [$href, true];
         return null;
     }
@@ -54,13 +63,15 @@ function hl_node(DOMNode $node): string {
     $body = ''; foreach ($node->childNodes as $child) $body .= hl_node($child);
     if (!in_array($tag, ['article','section','div','p','h1','h2','h3','h4','h5','h6','ul','ol','li','dl','dt','dd','strong','em','b','i','blockquote','pre','code','a','table','thead','tbody','tr','th','td','caption','br','hr','time','span','details','summary','figure','figcaption','small','nav'], true)) return $body;
     $attrs = '';
-    if (in_array($node->getAttribute('lang'), ['de','en'], true)) $attrs .= ' lang="'.hl_escape($node->getAttribute('lang')).'"';
+    if (in_array($node->getAttribute('lang'), ['de','en','es','es-419','pt-br','pt-BR','fr','fr-FR','ko','ko-KR'], true)) $attrs .= ' lang="'.hl_escape($node->getAttribute('lang')).'"';
     if ($tag === 'nav' && in_array('language-switch', preg_split('/\s+/', $node->getAttribute('class')), true)) $attrs .= ' class="hl-tabs" aria-label="Language / Sprache"';
     if ($node->getAttribute('aria-current') === 'page') $attrs .= ' aria-current="page"';
     if ($tag === 'th' && in_array($node->getAttribute('scope'), ['col','row','colgroup','rowgroup'], true)) $attrs .= ' scope="'.hl_escape($node->getAttribute('scope')).'"';
     if ($tag === 'caption') $attrs .= ' style="text-align:left;font-size:14px;line-height:1.5;padding-bottom:10px"';
     // Only fixed reader styles, never import CSS from remote HTML.
     $classes = preg_split('/\s+/', trim($node->getAttribute('class')));
+    if ($tag === 'nav' && in_array('headlight-toc', $classes, true)) $attrs .= ' class="headlight-toc" aria-label="'.hl_escape($node->getAttribute('aria-label')).'"';
+    if ($tag === 'ol' && in_array('toc', $classes, true)) $attrs .= ' class="hl-toc-list"';
     if ($tag === 'figure') {
         $style = 'margin:28px 0;clear:both';
         if (in_array('foto', $classes, true)) {
@@ -150,17 +161,47 @@ if (isset($_GET['image'])) {
     echo $bytes; exit;
 }
 
-$page = is_string($_GET['page'] ?? null) ? $_GET['page'] : ($english ? 'en/' : '');
-$readerEnglish = str_starts_with($page, 'en/');
-if (hl_route($page) === null) { http_response_code(404); $page=null; }
+$page = is_string($_GET['page'] ?? null) ? $_GET['page'] : ($korean ? 'ko/' : ($french ? 'fr/' : ($spanish ? 'es/' : ($portuguese ? 'pt-br/' : ($english ? 'en/' : '')))));
+$page = hl_route($page);
+if ($page === null) http_response_code(404);
+$readerLang = 'de';
+foreach (['en','es','pt-br','fr','ko'] as $lang) {
+    if ($page !== null && str_starts_with($page, $lang.'/')) { $readerLang = $lang; break; }
+}
+$readerEnglish = $readerLang === 'en';
+$readerKo = $readerLang === 'ko';
+$readerFr = $readerLang === 'fr';
+$readerEs = $readerLang === 'es';
+$readerPt = $readerLang === 'pt-br';
+$readerHome = $readerLang === 'de' ? '' : $readerLang.'/';
+$readerArchive = $readerLang === 'de' ? 'archiv/' : $readerLang.'/archive/';
+$readerAbout = $readerLang === 'de' ? 'ueber/' : $readerLang.'/about/';
+$hlHref = static fn(string $path): string => hl_escape(dude_page_href('/headlight/?page='.rawurlencode($path)));
+$readerLabels = [
+    'de'=>['Aktuell','Archiv','Über den Bericht','Berichtsseite abgerufen:','Ausgaben und Archiv bleiben im Account. Quellen und GitHub-Kommentare öffnen in einem neuen Tab.','Der Abruf ist momentan gestört. Angezeigt wird die zuletzt gespeicherte Fassung.','Diese Ausgabe ist nicht verfügbar.','Ältere Übersetzung'],
+    'en'=>['Latest','Archive','About','Report page retrieved:','Editions and archives stay in your account. Sources and GitHub discussions open in a new tab.','Retrieval is temporarily unavailable. Showing the last saved version.','This edition is unavailable.','Earlier translation'],
+    'es'=>['Actualidad','Archivo','Acerca del informe','Informe consultado:','Las ediciones y el archivo se mantienen en tu cuenta. Las fuentes y las conversaciones de GitHub se abren en otra pestaña.','No se puede actualizar el informe. Se muestra la última versión guardada.','Esta edición no está disponible.','Traducción anterior'],
+    'pt-br'=>['Atual','Arquivo','Sobre o relatório','Relatório consultado:','As edições e o arquivo permanecem na sua conta. Fontes externas e discussões no GitHub abrem em uma nova aba.','Não foi possível atualizar o relatório. A última versão salva está sendo exibida.','Esta edição não está disponível.','Tradução anterior'],
+    'fr'=>['Dernier numéro','Archives','À propos','Rapport consulté :','Les éditions et archives restent dans votre compte. Les sources et discussions GitHub s’ouvrent dans un nouvel onglet.','Le rapport ne peut pas être actualisé. La dernière version enregistrée est affichée.','Cette édition est indisponible.','Traduction précédente'],
+    'ko'=>['최신호','지난 호','보고서 소개','보고서 조회:','발행호와 지난 호는 계정 안에서 열립니다. 외부 출처와 GitHub 토론은 새 탭에서 열립니다.','보고서를 업데이트할 수 없어 마지막으로 저장된 버전을 표시합니다.','이 발행호를 이용할 수 없습니다.','이전 번역본'],
+][$readerLang];
 $html=''; $error=''; $stale=false; $fetchedAt=null;
-if ($page === null) $error='Diese Ausgabe ist nicht verfügbar.';
+// Keep the already published 19 December translations under their historic paths.
+$legacyTitles = ['es'=>'Del pánico cripto a la gestión de riesgos', 'pt-br'=>'Do pânico cripto à gestão de riscos', 'fr'=>'De la panique crypto à la gestion des risques', 'ko'=>'암호화폐 시장의 공포에서 리스크 관리로'];
+$legacyPage = isset($legacyTitles[$readerLang]) ? $readerLang.'/editions/2026-12-19/' : null;
+$legacyEdition = $page !== null && $page === $legacyPage;
+if ($page === null) $error=$readerLabels[6];
+elseif ($legacyEdition) {
+    $file = $readerPt ? __DIR__.'/pt-br-2026-12-19.html' : dirname(__DIR__,2).'/private/dudelytics-i18n/translations/'.$readerLang.'/headlight-2026-12-19.html';
+    $edition=@file_get_contents($file);
+    if ($edition===false || trim($edition)==='') $error=$readerLabels[6]; else $html=$edition;
+}
 else {
-    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r8';
+    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r9';
     $cachePath=$cacheDir.'/'.hash('sha256',$page).'.json';
     $cached = is_file($cachePath) ? json_decode((string)@file_get_contents($cachePath),true) : null;
     if (!is_array($cached) || !is_string($cached['html'] ?? null) || !is_int($cached['at'] ?? null)) $cached=null;
-    if ($cached && time()-$cached['at']<300) { $html=$cached['html']; $fetchedAt=$cached['at']; }
+    if ($cached && time()-$cached['at']<60) { $html=$cached['html']; $fetchedAt=$cached['at']; }
     else {
         try {
             if (!function_exists('curl_init') || !class_exists('DOMDocument')) throw new RuntimeException('Der Headlight-Reader benötigt cURL und DOM.');
@@ -172,11 +213,11 @@ else {
             }
         } catch (Throwable $e) {
             if ($cached) { $html=$cached['html'];$fetchedAt=$cached['at'];$stale=true; }
-            else $error=$readerEnglish?'Headlight cannot be loaded right now. Please try again later.':'Headlight kann gerade nicht geladen werden. Bitte später erneut versuchen.';
+            else $error=$readerLabels[6];
         }
     }
 }
-dude_page_start($readerEnglish ? 'Crypto-Headlight' : 'Krypto-Headlight', $readerEnglish ? 'The weekly briefing · directly in your account' : 'Die Wochenlage · direkt im Account');
+if($readerKo) dude_page_start('Crypto-Headlight','주간 시장 브리핑 · 계정에서 바로 읽기'); else dude_page_start($readerFr ? 'Crypto-Headlight' : ($readerEs ? 'Crypto-Headlight' : ($readerPt ? 'Crypto-Headlight' : ($readerEnglish ? 'Crypto-Headlight' : 'Krypto-Headlight'))), $readerFr ? 'Le point hebdomadaire · directement dans votre compte' : ($readerEs ? 'El panorama semanal · directamente en tu cuenta' : ($readerPt ? 'O panorama semanal · diretamente na sua conta' : ($readerEnglish ? 'The weekly briefing · directly in your account' : 'Die Wochenlage · direkt im Account'))));
 ?>
 <style>
 #hl-account .hl-reader{color-scheme:light;background:#fff;color:#211e1c}
@@ -187,19 +228,43 @@ dude_page_start($readerEnglish ? 'Crypto-Headlight' : 'Krypto-Headlight', $reade
 #hl-account .hl-reader :is(h2,h3,h4,table,hr){clear:both}
 #hl-account .hl-reader p.hl-copy{margin:0 0 1.05em;line-height:1.62}
 #hl-account .hl-photo figcaption{overflow-wrap:anywhere}
+#hl-account .hl-tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#hl-account .hl-tabs a{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+#hl-account .hl-reader > nav.hl-tabs[aria-label="Language / Sprache"] ~ nav.hl-tabs[aria-label="Language / Sprache"]{display:none}
+#hl-account .headlight-toc{background:#f8f6f3;border:1px solid #d5c9bc;border-radius:10px;padding:1em;margin:1.2em 0}
+#hl-account .headlight-toc p{margin:0 0 .45em}
+#hl-account .hl-toc-list{columns:2;column-gap:2em;padding-left:1.5em;margin:0;font-size:.95em}
+#hl-account .hl-toc-list li{break-inside:avoid;margin-bottom:.35em}
+@media(max-width:699px){#hl-account .hl-toc-list{columns:1}}
 @media(min-width:700px){#hl-account .hl-reader p.hl-copy{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}
 @media(max-width:699px){#hl-account .hl-reader .hl-photo{float:none!important;margin:1.1em auto!important;width:60%!important;max-width:190px!important}}
 </style>
-<div id="hl-account" lang="<?= $readerEnglish ? 'en' : 'de' ?>">
-<div class="hl-masthead" style="margin:0 0 24px;background:#070605"><img src="<?= hl_escape(dude_page_href('/headlight/?image='.rawurlencode('/assets/images/headlight-masthead'.($readerEnglish?'-en':'').'.webp'))) ?>" width="2172" height="724" alt="<?= $readerEnglish?'Dudelytics Crypto-Headlight – The weekly briefing on the productive crypto market':'Dudelytics Krypto-Headlight – Die Wochenlage des produktiven Kryptomarkts' ?>" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto"></div>
+<div id="hl-account" lang="<?= $readerKo ? 'ko-KR' : ($readerFr ? 'fr' : ($readerEs ? 'es-419' : ($readerPt ? 'pt-BR' : ($readerEnglish ? 'en' : 'de')))) ?>">
+<div class="hl-masthead" style="margin:0 0 24px;background:#070605"><img src="<?= hl_escape(dude_page_href('/headlight/?image='.rawurlencode('/assets/images/headlight-masthead'.(($readerLang !== 'de')?'-en':'').'.webp'))) ?>" width="2172" height="724" alt="<?= $readerKo?'Dudelytics Crypto-Headlight – 생산적 암호화폐 시장 주간 브리핑':($readerFr?'Dudelytics Crypto-Headlight – le point hebdomadaire du marché crypto productif':($readerEs?'Dudelytics Crypto-Headlight – panorama semanal del mercado cripto productivo':($readerPt?'Dudelytics Crypto-Headlight – panorama semanal do mercado cripto produtivo':($readerEnglish?'Dudelytics Crypto-Headlight – The weekly briefing on the productive crypto market':'Dudelytics Krypto-Headlight – Die Wochenlage des produktiven Kryptomarkts')))) ?>" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto"></div>
+<div data-i18n-skip="true">
 <nav class="hl-tabs" aria-label="Headlight">
-<a href="<?= hl_escape(dude_page_href('/headlight/?page='.($readerEnglish?'en%2F':''))) ?>"<?= in_array($page,['','en/'],true)?' aria-current="page"':'' ?>><?= $readerEnglish?'Latest':'Aktuell' ?></a>
-<a href="<?= hl_escape(dude_page_href('/headlight/?page='.($readerEnglish?'en%2Farchive%2F':'archiv%2F'))) ?>"<?= in_array($page,['archiv/','en/archive/'],true)?' aria-current="page"':'' ?>><?= $readerEnglish?'Archive':'Archiv' ?></a>
-<a href="<?= hl_escape(dude_page_href('/headlight/?page='.($readerEnglish?'en%2Fabout%2F':'ueber%2F'))) ?>"<?= in_array($page,['ueber/','en/about/'],true)?' aria-current="page"':'' ?>><?= $readerEnglish?'About':'Über den Bericht' ?></a>
+<a href="<?= $hlHref($readerHome) ?>"<?= $page===$readerHome?' aria-current="page"':'' ?>><?= hl_escape($readerLabels[0]) ?></a>
+<a href="<?= $hlHref($readerArchive) ?>"<?= $page===$readerArchive?' aria-current="page"':'' ?>><?= hl_escape($readerLabels[1]) ?></a>
+<a href="<?= $hlHref($readerAbout) ?>"<?= $page===$readerAbout?' aria-current="page"':'' ?>><?= hl_escape($readerLabels[2]) ?></a>
 </nav>
-<?php if ($stale): ?><div class="auth-alert bad" role="status"><?= $readerEnglish?'Retrieval is temporarily unavailable. Showing the last saved version.':'Der Abruf ist momentan gestört. Angezeigt wird die zuletzt gespeicherte Fassung.' ?></div><?php endif; ?>
-<?php if ($error!==''): ?><div class="auth-alert bad" role="alert"><?= hl_escape($error) ?></div><?php else: ?><div class="hl-reader"><?= $html ?></div><?php endif; ?>
-<?php if ($fetchedAt): ?><p class="help"><?= $readerEnglish?'Report page retrieved:':'Berichtsseite abgerufen:' ?> <?= hl_escape(gmdate('d.m.Y H:i',$fetchedAt)) ?> UTC. <?= $readerEnglish?'The analysis timestamps are recorded in each edition.':'Die Datenstände der Analyse stehen im jeweiligen Bericht.' ?></p><?php endif; ?>
-<p class="help"><?= $readerEnglish?'Editions and archives stay in your account. Sources and GitHub discussions open in a new tab.':'Ausgaben und Archiv bleiben im Account. Quellen und GitHub-Kommentare öffnen in einem neuen Tab.' ?></p>
+<?php if ($stale): ?><div class="auth-alert bad" role="status"><?= hl_escape($readerLabels[5]) ?></div><?php endif; ?>
+<?php if ($error!==''): ?><div class="auth-alert bad" role="alert"><?= hl_escape($error) ?></div><?php else: ?>
+<div class="hl-reader" data-i18n-skip="true">
+<?php if ($legacyEdition): ?>
+<nav class="hl-tabs" aria-label="Language / Sprache">
+<?php foreach (['de','en','es','pt-br','fr','ko'] as $l): $target=($l==='de'?'ausgaben/':$l.'/editions/').'2026-12-19/'; ?>
+<a href="<?= $hlHref($target) ?>" lang="<?= hl_escape($l) ?>"<?= $l===$readerLang?' aria-current="page"':'' ?>><?= hl_escape(strtoupper($l)) ?></a>
+<?php endforeach; ?>
+</nav>
+<?php endif; ?>
+<?= $html ?>
+<?php if ($page===$readerArchive && $legacyPage!==null && !str_contains($html,rawurlencode($legacyPage))): ?>
+<p><a href="<?= $hlHref($legacyPage) ?>">19.12.2026 · <?= hl_escape($legacyTitles[$readerLang]) ?></a> (<?= hl_escape($readerLabels[7]) ?>)</p>
+<?php endif; ?>
+</div>
+<?php endif; ?>
+<?php if ($fetchedAt): ?><p class="help"><?= hl_escape($readerLabels[3]) ?> <?= hl_escape(gmdate('d.m.Y H:i',$fetchedAt)) ?> UTC.</p><?php endif; ?>
+<p class="help"><?= hl_escape($readerLabels[4]) ?></p>
+</div>
 </div>
 <?php dude_page_end(); ?>
