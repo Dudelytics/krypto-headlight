@@ -1,0 +1,8 @@
+---
+lang: ja
+layout: localized
+title: "生産的な暗号資産市場の週次動向"
+description: "Dudelyticsのオリジナルデータ、明快な分析、そして今週の主要な暗号資産の動向。誰でも無料で閲覧可能です。"
+permalink: /ja/
+---
+{% assign L = site.data.headlight_languages[page.lang] %}{% assign local_posts = site.posts | where: 'lang', page.lang %}{% assign latest = local_posts.first %}{% if latest %}<article><p class="eyebrow">{{ L.edition | escape }} · {{ latest.date | date: "%Y/%m/%d" }}</p><h1>{{ latest.title | escape }}</h1>{% include localized-newsletter.html placement="intro" %}<div class="prose">{{ latest.content }}</div>{% include localized-discussion.html issue=latest %}{% include localized-newsletter.html placement="footer" %}</article><p><a href="{{ L.archive_path | relative_url }}">{{ L.earlier | escape }} →</a></p>{% else %}<section class="hero"><h1>Dudelytics Crypto-Headlight</h1><p>{{ L.no_editions | escape }}</p></section>{% endif %}

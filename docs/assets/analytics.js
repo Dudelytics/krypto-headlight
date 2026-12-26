@@ -12,7 +12,12 @@
   try { scriptUrl = new URL(config.dataset.scriptUrl); } catch { return; }
   if (scriptUrl.protocol !== 'https:' || !['cloud.umami.is', 'analytics.eu.umami.is', 'analytics.us.umami.is'].includes(scriptUrl.hostname) || scriptUrl.pathname !== '/script.js') return;
   const english = document.documentElement?.lang === 'en';
-  const copy = english ? {
+  const copy = document.documentElement?.lang === 'ja' ? {
+    privacy: 'プライバシー設定を尊重し、計測を無効にしています。',
+    enabled: 'このページの閲覧計測は有効です。',
+    unavailable: '計測を利用できません。引き続きお読みいただけます。',
+    disabled: '計測は無効です。'
+  } : english ? {
     privacy: 'Your privacy signal is respected: measurement is disabled.',
     enabled: 'Measurement is enabled for this page view.',
     unavailable: 'Measurement is unavailable. You can continue reading.',
@@ -32,8 +37,8 @@
   let active = 0, last = performance.now(), interaction = last;
   const sent = new Set();
   const article = document.querySelector('article .prose');
-  const isIssue = !!article && (['/', '/en/'].includes(location.pathname) || /^\/(?:ausgaben|en\/editions)\/\d{4}-\d{2}-\d{2}\/$/.test(location.pathname));
-  const path = isIssue ? location.pathname : ['/','/archiv/','/ueber/','/en/','/en/archive/','/en/about/'].includes(location.pathname) ? location.pathname : '/other/';
+  const isIssue = !!article && (['/', '/en/', '/ja/'].includes(location.pathname) || /^\/(?:ausgaben|en\/editions|ja\/editions)\/\d{4}-\d{2}-\d{2}\/$/.test(location.pathname));
+  const path = isIssue ? location.pathname : ['/','/archiv/','/ueber/','/en/','/en/archive/','/en/about/','/ja/','/ja/archive/','/ja/about/','/ja/privacy/'].includes(location.pathname) ? location.pathname : '/other/';
   let referrer = '';
   try { referrer = new URL(document.referrer).origin; } catch { /* Direct or unavailable. */ }
   function track(name) {

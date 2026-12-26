@@ -1,0 +1,25 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Dudelytics Crypto-Headlight</title>
+<subtitle>生産的な暗号資産市場の週次動向</subtitle>
+<id>{{ '/ja/' | absolute_url | xml_escape }}</id>
+<link href="{{ '/ja/feed.xml' | absolute_url | xml_escape }}" rel="self"/>
+<link href="{{ '/ja/' | absolute_url | xml_escape }}"/>
+<updated>{{ site.time | date_to_xmlschema }}</updated>
+<author><name>Dudelytics</name><uri>https://dudelytics.com/</uri></author>
+{% assign japanese_posts = site.posts | where: 'lang', 'ja' %}
+{% for post in japanese_posts limit: 20 %}<entry>
+<title>{{ post.title | xml_escape }}</title>
+<id>{{ post.url | absolute_url | xml_escape }}</id>
+<link href="{{ post.url | absolute_url | xml_escape }}"/>
+<updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+<published>{{ post.date | date_to_xmlschema }}</published>
+<summary>{{ post.description | xml_escape }}</summary>
+<content type="html">{{ post.content | xml_escape }}</content>
+</entry>{% endfor %}
+</feed>
+
+
