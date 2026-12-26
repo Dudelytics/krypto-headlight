@@ -143,3 +143,55 @@ article{padding-top:32px}
 
 .hl52 .sources,.hl52 .sources50{font-size:.875rem;line-height:1.55}.hl52 figure.editorial-photo{clear:none}.hl52 .native-figure img{height:auto}.hl52 > p:first-child{font-size:1.2em;color:var(--accent)}.language-switch{flex-wrap:wrap}.language-switch a{white-space:nowrap}
 @media(max-width:680px){.hl52 figure.editorial-photo{float:none;width:100%;margin:1em auto}}
+
+.prose:has(.hl52),.prose.hl52{max-width:1040px}
+
+/* Compact, responsive illustrations and unobtrusive references. */
+.hl52{container-type:inline-size}
+.hl52 figure.hl-chart{box-sizing:border-box;clear:both;width:100%;max-width:720px;margin:1.15em auto 1.4em;break-inside:avoid}
+.hl52 figure.hl-chart-pair{max-width:900px}
+.hl52 figure.hl-chart img{display:block;width:100%;max-width:100%;height:auto;border-radius:8px}
+.hl52 figure.hl-chart figcaption{font-size:13px;line-height:1.5;margin-top:6px;overflow-wrap:anywhere}
+.hl52 figure.hl-chart .hl-enlarge{font-size:13px;line-height:1.5;display:inline-block;margin-left:.4em;font-weight:650;white-space:normal}
+.hl52 .native-figure{padding:12px;background:#171410;color:#fff4e7;border-radius:10px}
+.hl52 .native-figure .figure-series{font:700 11px/1.5 Arial,sans-serif;letter-spacing:.08em;color:#ff974b;margin:0 0 5px}
+.hl52 .native-figure .figure-title{font:700 19px/1.25 Arial,sans-serif;color:#fff4e7;margin:0 0 10px}
+.hl52 .native-figure figcaption{color:#e8d9c8}
+.hl52 .native-figure figcaption a{color:#ffc596}
+.hl52 .chart-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hl52 .chart-pane{min-width:0;background:#faf9f3;color:#2b2520;border-radius:6px;padding:8px}
+.hl52 .chart-pane .chart-label{font:700 15px/1.3 Arial,sans-serif;color:#2b2520;margin:0 0 6px}
+.hl52 .chart-pane .hl-enlarge{color:#8f351f;margin:6px 0 0}
+.hl52 .plot-crop{aspect-ratio:auto;overflow:visible}
+.hl52 .plot-crop img{width:100%;height:auto}
+.hl52 .hl-flow-section{display:flow-root;clear:both}
+.hl52 figure.editorial-photo{box-sizing:border-box;clear:none;float:right;width:28%;max-width:225px;margin:.25em 0 1em 1.15em;padding:7px;background:#faf6ed;border:1px solid #dfd4c6;border-radius:9px;break-inside:avoid}
+.hl52 figure.editorial-photo.photo-left{float:left;margin:.25em 1.15em 1em 0}
+.hl52 figure.editorial-photo.photo-portrait{width:23%;max-width:175px}
+.hl52 figure.editorial-photo img{width:100%;height:auto;border-radius:6px}
+.hl52 figure.editorial-photo figcaption{font-size:11.5px;line-height:1.4;margin:5px 2px 2px;overflow-wrap:anywhere}
+.hl52 .hl-source-inline{font-size:.77em;line-height:1.5;white-space:normal;color:inherit}
+.hl52 details.hl-source-details{clear:both;margin:.8em 0 1.2em;max-width:100%;font-size:13px;line-height:1.55;border:1px solid #ded5ca;border-radius:7px;padding:.5em .8em;background:#faf8f4}
+.hl52 details.hl-source-details summary{cursor:pointer;color:#8f351f;font-weight:650}
+.hl52 details.hl-source-details :is(p,ul){font-size:13px;line-height:1.55;margin:.6em 0;max-width:none}
+.hl52 details.hl-source-details ul{padding-left:1.15em}
+.hl52 details.hl-source-details li{margin:.25em 0}
+@container (min-width:880px){
+ .hl52 figure.hl-chart-flow{float:right;clear:none;width:55%;max-width:565px;margin:.2em 0 1em 1.2em}
+ .hl52 figure.hl-chart-flow.hl-chart-left{float:left;margin:.2em 1.2em 1em 0}
+ .hl52 .hl-flow-section>p.hl-copy{max-width:none;text-align:start}
+}
+@container (max-width:720px){
+ .hl52 .chart-pair{grid-template-columns:1fr}
+ .hl52 figure.hl-chart-pair{max-width:570px}
+}
+@container (max-width:560px){
+ .hl52 figure.editorial-photo,.hl52 figure.editorial-photo.photo-left,.hl52 figure.editorial-photo.photo-portrait{float:none;width:66%;max-width:210px;margin:.65em auto 1em}
+ .hl52 figure.editorial-photo.photo-portrait{max-width:160px}
+ .hl52 .native-figure{padding:9px}
+}
+@media print{
+ .hl52 figure.hl-chart-flow,.hl52 figure.editorial-photo{float:none;clear:both;margin:1em auto}
+ .hl52 .native-figure{background:white;color:#111;border:1px solid #bbb}
+ .hl52 .native-figure :is(.figure-series,.figure-title,figcaption,figcaption a){color:#111}
+}

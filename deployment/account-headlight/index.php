@@ -72,7 +72,10 @@ function hl_node(DOMNode $node): string {
     $classes = preg_split('/\s+/', trim($node->getAttribute('class')));
     if ($tag === 'nav' && in_array('headlight-toc', $classes, true)) $attrs .= ' class="headlight-toc" aria-label="'.hl_escape($node->getAttribute('aria-label')).'"';
     if ($tag === 'ol' && in_array('toc', $classes, true)) $attrs .= ' class="hl-toc-list"';
-    if ($tag === 'figure') {
+    if ($tag === 'figure' && (in_array('hl-chart', $classes, true) || in_array('editorial-photo', $classes, true))) {
+        $allowed = array_intersect(['hl-chart','hl-chart-centered','hl-chart-flow','hl-chart-right','hl-chart-left','hl-chart-pair','native-figure','editorial-photo','photo-left','photo-portrait'], $classes);
+        $attrs .= ' class="'.hl_escape(implode(' ', $allowed)).'"';
+    } elseif ($tag === 'figure') {
         $style = 'margin:28px 0;clear:both';
         if (in_array('foto', $classes, true)) {
             $style = 'float:right;width:30%;max-width:225px;margin:4px 0 16px 22px;break-inside:avoid';
@@ -83,6 +86,18 @@ function hl_node(DOMNode $node): string {
         $attrs .= ' style="'.$style.'"';
     }
     if ($tag === 'p' && in_array('hl-copy', $classes, true)) $attrs .= ' class="hl-copy"';
+    if ($tag === 'p' && in_array('hl-source-note', $classes, true)) $attrs .= ' class="hl-source-note"';
+    // Preserve only the fixed markup classes used by the compact reader layout.
+    $readerClasses = [
+        'div' => ['hl52','hl-flow-section','figure-series','figure-title','chart-pair','chart-pane','chart-label','plot-crop'],
+        'details' => ['hl-source-details'],
+        'span' => ['hl-source-inline'],
+        'a' => ['hl-enlarge'],
+    ];
+    if (isset($readerClasses[$tag]) && !in_array('source-notes', $classes, true)) {
+        $allowed = array_intersect($readerClasses[$tag], $classes);
+        if ($allowed) $attrs .= ' class="'.hl_escape(implode(' ', $allowed)).'"';
+    }
     if ($tag === 'p' && in_array('sources50', $classes, true)) $attrs .= ' style="font-size:14px;line-height:1.45"';
     if ($tag === 'small') $attrs .= ' style="display:block;font-size:12px"';
     if ($tag === 'figcaption') $attrs .= ' style="font-size:14px;line-height:1.5;margin-top:8px"';
@@ -197,7 +212,7 @@ elseif ($legacyEdition) {
     if ($edition===false || trim($edition)==='') $error=$readerLabels[6]; else $html=$edition;
 }
 else {
-    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r9';
+    $cacheDir=dirname(__DIR__,2).'/private/dudelytics-app/headlight-cache-r10';
     $cachePath=$cacheDir.'/'.hash('sha256',$page).'.json';
     $cached = is_file($cachePath) ? json_decode((string)@file_get_contents($cachePath),true) : null;
     if (!is_array($cached) || !is_string($cached['html'] ?? null) || !is_int($cached['at'] ?? null)) $cached=null;
@@ -238,6 +253,56 @@ if($readerKo) dude_page_start('Crypto-Headlight','주간 시장 브리핑 · 계
 @media(max-width:699px){#hl-account .hl-toc-list{columns:1}}
 @media(min-width:700px){#hl-account .hl-reader p.hl-copy{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}}
 @media(max-width:699px){#hl-account .hl-reader .hl-photo{float:none!important;margin:1.1em auto!important;width:60%!important;max-width:190px!important}}
+
+/* Compact, responsive illustrations and unobtrusive references. */
+#hl-account .hl-reader .hl52{container-type:inline-size}
+#hl-account .hl-reader .hl52 figure.hl-chart{box-sizing:border-box;clear:both;width:100%;max-width:720px;margin:1.15em auto 1.4em;break-inside:avoid}
+#hl-account .hl-reader .hl52 figure.hl-chart-pair{max-width:900px}
+#hl-account .hl-reader .hl52 figure.hl-chart img{display:block;width:100%;max-width:100%;height:auto;border-radius:8px}
+#hl-account .hl-reader .hl52 figure.hl-chart figcaption{font-size:13px;line-height:1.5;margin-top:6px;overflow-wrap:anywhere}
+#hl-account .hl-reader .hl52 figure.hl-chart .hl-enlarge{font-size:13px;line-height:1.5;display:inline-block;margin-left:.4em;font-weight:650;white-space:normal}
+#hl-account .hl-reader .hl52 .native-figure{padding:12px;background:#171410;color:#fff4e7;border-radius:10px}
+#hl-account .hl-reader .hl52 .native-figure .figure-series{font:700 11px/1.5 Arial,sans-serif;letter-spacing:.08em;color:#ff974b;margin:0 0 5px}
+#hl-account .hl-reader .hl52 .native-figure .figure-title{font:700 19px/1.25 Arial,sans-serif;color:#fff4e7;margin:0 0 10px}
+#hl-account .hl-reader .hl52 .native-figure figcaption{color:#e8d9c8}
+#hl-account .hl-reader .hl52 .native-figure figcaption a{color:#ffc596}
+#hl-account .hl-reader .hl52 .chart-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#hl-account .hl-reader .hl52 .chart-pane{min-width:0;background:#faf9f3;color:#2b2520;border-radius:6px;padding:8px}
+#hl-account .hl-reader .hl52 .chart-pane .chart-label{font:700 15px/1.3 Arial,sans-serif;color:#2b2520;margin:0 0 6px}
+#hl-account .hl-reader .hl52 .chart-pane .hl-enlarge{color:#8f351f;margin:6px 0 0}
+#hl-account .hl-reader .hl52 .plot-crop{aspect-ratio:auto;overflow:visible}
+#hl-account .hl-reader .hl52 .plot-crop img{width:100%;height:auto}
+#hl-account .hl-reader .hl52 .hl-flow-section{display:flow-root;clear:both}
+#hl-account .hl-reader .hl52 figure.editorial-photo{box-sizing:border-box;clear:none;float:right;width:28%;max-width:225px;margin:.25em 0 1em 1.15em;padding:7px;background:#faf6ed;border:1px solid #dfd4c6;border-radius:9px;break-inside:avoid}
+#hl-account .hl-reader .hl52 figure.editorial-photo.photo-left{float:left;margin:.25em 1.15em 1em 0}
+#hl-account .hl-reader .hl52 figure.editorial-photo.photo-portrait{width:23%;max-width:175px}
+#hl-account .hl-reader .hl52 figure.editorial-photo img{width:100%;height:auto;border-radius:6px}
+#hl-account .hl-reader .hl52 figure.editorial-photo figcaption{font-size:11.5px;line-height:1.4;margin:5px 2px 2px;overflow-wrap:anywhere}
+#hl-account .hl-reader .hl52 .hl-source-inline{font-size:.77em;line-height:1.5;white-space:normal;color:inherit}
+#hl-account .hl-reader .hl52 details.hl-source-details{clear:both;margin:.8em 0 1.2em;max-width:100%;font-size:13px;line-height:1.55;border:1px solid #ded5ca;border-radius:7px;padding:.5em .8em;background:#faf8f4}
+#hl-account .hl-reader .hl52 details.hl-source-details summary{cursor:pointer;color:#8f351f;font-weight:650}
+#hl-account .hl-reader .hl52 details.hl-source-details :is(p,ul){font-size:13px;line-height:1.55;margin:.6em 0;max-width:none}
+#hl-account .hl-reader .hl52 details.hl-source-details ul{padding-left:1.15em}
+#hl-account .hl-reader .hl52 details.hl-source-details li{margin:.25em 0}
+@container (min-width:880px){
+ #hl-account .hl-reader .hl52 figure.hl-chart-flow{float:right;clear:none;width:55%;max-width:565px;margin:.2em 0 1em 1.2em}
+ #hl-account .hl-reader .hl52 figure.hl-chart-flow.hl-chart-left{float:left;margin:.2em 1.2em 1em 0}
+ #hl-account .hl-reader .hl52 .hl-flow-section>p.hl-copy{max-width:none;text-align:start}
+}
+@container (max-width:720px){
+ #hl-account .hl-reader .hl52 .chart-pair{grid-template-columns:1fr}
+ #hl-account .hl-reader .hl52 figure.hl-chart-pair{max-width:570px}
+}
+@container (max-width:560px){
+ #hl-account .hl-reader .hl52 figure.editorial-photo,#hl-account .hl-reader .hl52 figure.editorial-photo.photo-left,#hl-account .hl-reader .hl52 figure.editorial-photo.photo-portrait{float:none;width:66%;max-width:210px;margin:.65em auto 1em}
+ #hl-account .hl-reader .hl52 figure.editorial-photo.photo-portrait{max-width:160px}
+ #hl-account .hl-reader .hl52 .native-figure{padding:9px}
+}
+@media print{
+ #hl-account .hl-reader .hl52 figure.hl-chart-flow,#hl-account .hl-reader .hl52 figure.editorial-photo{float:none;clear:both;margin:1em auto}
+ #hl-account .hl-reader .hl52 .native-figure{background:white;color:#111;border:1px solid #bbb}
+ #hl-account .hl-reader .hl52 .native-figure :is(.figure-series,.figure-title,figcaption,figcaption a){color:#111}
+}
 </style>
 <div id="hl-account" lang="<?= $readerKo ? 'ko-KR' : ($readerFr ? 'fr' : ($readerEs ? 'es-419' : ($readerPt ? 'pt-BR' : ($readerEnglish ? 'en' : 'de')))) ?>">
 <div class="hl-masthead" style="margin:0 0 24px;background:#070605"><img src="<?= hl_escape(dude_page_href('/headlight/?image='.rawurlencode('/assets/images/headlight-masthead'.(($readerLang !== 'de')?'-en':'').'.webp'))) ?>" width="2172" height="724" alt="<?= $readerKo?'Dudelytics Crypto-Headlight – 생산적 암호화폐 시장 주간 브리핑':($readerFr?'Dudelytics Crypto-Headlight – le point hebdomadaire du marché crypto productif':($readerEs?'Dudelytics Crypto-Headlight – panorama semanal del mercado cripto productivo':($readerPt?'Dudelytics Crypto-Headlight – panorama semanal do mercado cripto produtivo':($readerEnglish?'Dudelytics Crypto-Headlight – The weekly briefing on the productive crypto market':'Dudelytics Krypto-Headlight – Die Wochenlage des produktiven Kryptomarkts')))) ?>" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto"></div>

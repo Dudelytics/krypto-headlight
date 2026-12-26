@@ -16,6 +16,8 @@ discussion_url: "https://github.com/Dudelytics/krypto-headlight/discussions/[Num
 
 **Inhaltsverzeichnis (vor dem Leitartikel):** Alle Hauptabschnitte als sichtbare Sprunglinks in der jeweiligen Sprache, einschließlich Praxistest und Wochenfragen, sofern vorhanden. ASCII-IDs als Sprungziele verwenden. Vor der Freigabe auf der öffentlichen Seite und im Accountbereich testen.
 
+**Grafik- und Quellenlayout:** Dichte Marktvergleiche kompakt zentrieren; Nebencharts und Fotos bei ausreichender Artikelbreite mit Textumfluss einbetten, mobil untereinander. Originalgrafiken über einen getrennten Vergrößerungslink zugänglich halten; Quellenlinks dezent am jeweiligen Absatz, längere Quellen- und Datenstandblöcke aufklappbar. Alle Bildunterschriften, Quellen, Messzeitpunkte und Alt-Texte beibehalten.
+
 ## Die Woche in drei Sätzen
 [Dude macht Appetit: drei zugängliche Sätze über das, was diese Woche los war und was wir uns gemeinsam anschauen. Konkrete Themen, Spannungsbogen, persönliche Einladung; keine Zahlenparade oder Fachkürzel. Noch keine vollständige Zusammenfassung.]
 
