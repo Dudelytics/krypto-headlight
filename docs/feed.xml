@@ -10,7 +10,7 @@ layout: null
 <link href="{{ '/' | absolute_url | xml_escape }}"/>
 <updated>{{ site.time | date_to_xmlschema }}</updated>
 <author><name>Dudelytics</name><uri>https://dudelytics.com/</uri></author>
-{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" | where_exp: "post", "post.lang != 'es'" | where_exp: "post", "post.lang != 'pt-br'" | where_exp: "post", "post.lang != 'fr'" | where_exp: "post", "post.lang != 'ko'" %}
+{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" | where_exp: "post", "post.lang != 'es'" | where_exp: "post", "post.lang != 'pt-br'" | where_exp: "post", "post.lang != 'fr'" | where_exp: "post", "post.lang != 'ko'" | where_exp: "post", "post.lang != 'ja'" %}
 {% for post in german_posts limit: 20 %}<entry>
 <title>{{ post.title | xml_escape }}</title>
 <id>{{ post.url | absolute_url | xml_escape }}</id>

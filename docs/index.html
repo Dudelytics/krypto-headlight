@@ -2,7 +2,7 @@
 translation_url: /en/
 title: "Die Wochenlage des produktiven Kryptomarkts"
 ---
-{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" | where_exp: "post", "post.lang != 'es'" | where_exp: "post", "post.lang != 'pt-br'" | where_exp: "post", "post.lang != 'fr'" | where_exp: "post", "post.lang != 'ko'" %}
+{% assign german_posts = site.posts | where_exp: "post", "post.lang != 'en'" | where_exp: "post", "post.lang != 'es'" | where_exp: "post", "post.lang != 'pt-br'" | where_exp: "post", "post.lang != 'fr'" | where_exp: "post", "post.lang != 'ko'" | where_exp: "post", "post.lang != 'ja'" %}
 {% assign latest = german_posts.first %}
 {% if latest %}
 <article>
