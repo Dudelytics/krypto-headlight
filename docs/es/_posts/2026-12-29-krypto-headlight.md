@@ -1,6 +1,6 @@
 ---
 layout: localized-post
-title: "'Así fue el año 2026 en el mundo de las criptomonedas: un balance' · Parte II"
+title: "Así fue el año 2026 en el mundo de las criptomonedas: un balance · Parte II"
 lang: es
 date: 2026-12-29
 permalink: /es/editions/2026-12-29/

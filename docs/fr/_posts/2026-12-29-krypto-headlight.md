@@ -1,6 +1,6 @@
 ---
 layout: localized-post
-title: "'L''année 2026 dans le monde des cryptomonnaies : bilan' · Partie II"
+title: "L'année 2026 dans le monde des cryptomonnaies : bilan · Partie II"
 lang: fr
 date: 2026-12-29
 permalink: /fr/editions/2026-12-29/
