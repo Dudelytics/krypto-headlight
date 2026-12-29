@@ -165,7 +165,7 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <p class="hl-copy">No último dia de junho, uma iniciativa com mais de 140 empresas participantes anunciou uma nova stablecoin chamada Open USD. Entre as participantes estavam a Visa, a Mastercard, a Stripe, a Coinbase e diversos bancos e empresas de tecnologia. Os rendimentos das reservas deveriam ser repassados aos parceiros envolvidos, após a dedução de uma taxa administrativa. A disputa ocorrida em maio sobre os rendimentos do dinheiro digital assumiu uma nova dimensão.</p>
 <p class="hl-copy">O que o público ainda não sabia em 30 de junho: a Strategy já havia vendido Bitcoin novamente nos dois últimos dias do mês. Desta vez, não se tratava de 32 unidades. O mundo ficaria sabendo quantos eram no dia 6 de julho.</p>
 <p class="hl-copy">E se, justamente, o comprador em quem tantos haviam depositado confiança se tornasse o vendedor – quem compraria o Bitcoin dele? O primeiro semestre havia terminado. O segundo já tinha preparado sua resposta.</p>
-<p class="hl-copy"><em>Continua.</em></p>
+<p class="hl-copy"><strong><a href="/pt-br/editions/2026-12-29/">Leia mais: Parte II – julho a dezembro de 2026</a></strong></p>
 <hr>
 <h2 id="sources">Fontes e base de dados</h2>
 <p class="hl-copy"><em>Data de redação: 28 de dezembro de 2026. As fontes estão agrupadas de acordo com os temas dos capítulos.</em></p>
