@@ -140,7 +140,8 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <p class="hl-copy">32ビットコイン。</p>
 <p class="hl-copy">6月は、このそれほど多くない数字から始まった。それ単体では、世界市場を破滅に追い込むような売り上げではなかった。しかし、ある人物は、おそらく最も著名なビットコイン購入者でさえ、その約束には限界があることに気づいていたことを明かした。その限界とは、次の支払期日だった。</p>
 <h3 id="subsection-22">そのお金には約束があった</h3>
-<p class="hl-copy">6月5日、ビットコインは一時5万9100ドル前後まで下落し、2024年秋以来初めて6万ドルを割り込んだ。1月には、新たな史上最高値までどれくらいかかるかについて議論されていた。その間、6万という数字が維持できるかどうかが焦点となっていた。</p>
+<p class="hl-copy">6月5日、ビットコインの価格は一時約59,100米ドルまで下落し、2024年秋以来初めて60,000米ドルを割り込んだ。1月の時点では、新たな史上最高値を更新するまでどれくらいかかるかという議論がなされていた。しかし、その時点では、60,000米ドルの大台を維持できるかどうかが焦点となっていた。</p>
+<p class="hl-copy">Zcashへの打撃はさらに大きかった。6月4日、Shielded Labsは、5月末に発見された「Shielded Orchard」プール内の脆弱性を公表した。この脆弱性を利用すれば、気づかれることなく偽のZECを生成することが可能だったという。6月3日には緊急アップグレードによってこの脆弱性はすでに修正されていたが、それ以前に悪用されていたかどうかは、確証を持って明らかにすることはできなかった。この事実が明らかになると、ZECの価値は一時的に半分以上も下落した。これは、通貨供給量の検証可能な完全性によってその信頼性が左右されていた通貨にとって、痛烈な信頼の失墜となった。</p>
 <p class="hl-copy">ロイター通信は今週金曜日、金融市場における関心の移り変わりを報じた。人工知能への熱狂や大手テクノロジー企業の相次ぐ新規株式公開（IPO）が投資家を惹きつける一方で、かつて投機家たちのお気に入りだった銘柄は輝きを失っていた。そして6月12日、そうした出来事の一つが、歴史的な規模の出来事へと発展した。SpaceXが上場した。新規株式公開（IPO）の調達額は750億ドルに達した。初日の取引で株価は約19％上昇した。取引終了時点で、スペースXの時価総額は約2.1兆ドルとなった。</p>
 <p class="hl-copy">その評価を妥当だと考える必要はなかったが、そこで何が起きているのかを理解することはできた。ビットコインは、投資家の注目と資金をめぐって競合相手が現れた。暗号資産からSpaceXやAI関連株へと直接どれだけの資金が流れたかは、これらの数字からは読み取れない。金融市場はビットコインに対して忠誠を誓うことはなかった。</p>
 <p class="hl-copy">そのお金は、どうやらポリアモリーだったようだ。</p>
@@ -163,7 +164,7 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <p class="hl-copy">6月29日、Strategyは保有するビットコインの収益化に向けた公式プログラムを発表した。ビットコイン売却による最大12億5000万ドルの追加収益は、ドル準備金の資金調達に充てることができた。さらに、優先配当や利払いの資金調達、および一定の条件の下での自社証券の買い戻しのための売却も承認されていた。多額の財政的負担を抱える企業の立場からすれば、これは理解できる措置だった。新たな枠組みでは、そのような売却が認められていたが、Strategy社にそれを義務づけるものではなかった。しかし、突然、ビットコインの売却はもはや考えられない例外的なケースではなくなった。それは企業戦略の一環だった。</p>
 <p class="hl-copy">6月の最終日、140社以上の企業が参加するイニシアチブが、「Open USD」という新しいステーブルコインを発表した。参加企業には、Visa、Mastercard、Stripe、Coinbaseのほか、数多くの銀行やテクノロジー企業が含まれていた。準備金の収益は、管理手数料を差し引いた上で、参加パートナーに分配されるべきである。5月に発生したデジタル通貨の収益をめぐる争いは、新たな局面を迎えた。</p>
 <p class="hl-copy">6月30日の時点で一般にはまだ知られていなかったことだが、Strategyは同月の最後の2日間にもう一度ビットコインを売却していた。今回は32個の話ではなかった。その数がどれほどだったかは、7月6日に世界が知ることになるはずだった。</p>
-<p class="hl-copy">そして、多くの人が頼りにしていた買い手が、まさかの売り手になってしまったとしたら――一体誰が彼からビットコインを買ってくれるというのか？上半期が終わった。2人目はすでに答えを用意していた。</p>
+<p class="hl-copy">そして、多くの人が頼りにしていた買い手が、まさかの売り手になってしまったとしたら――一体誰が彼からビットコインを買ってくれるというのか？上半期は終わった。下半期には、その答えがすでに見えてくるはずだ。</p>
 <p class="hl-copy"><em>続きは次回。</em></p>
 <hr>
 <h2 id="sources">出典およびデータ根拠</h2>
@@ -254,7 +255,9 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <strong>株価とETFの資金動向：</strong> <a href="https://coinmarketcap.com/historical/20251231/">CoinMarketCap, 2025-12-31</a>; <a href="https://coinmarketcap.com/historical/20260531/">2026-05-31</a>; <a href="https://coinmarketcap.com/historical/20260630/">2026-06-30</a>; <a href="https://www.theblock.co/news/markets/2026-06-30-bitcoin-etf-worst-month-yet-406802">The Block / SoSoValue, 2026-06-30</a>.</li>
 <li>
 <strong>Open USDおよび6月の終値：</strong> <a href="https://joinopenstandard.com/blog/introducing-open-usd">Open Standard, 2026-06-30</a>; <a href="https://www.sec.gov/Archives/edgar/data/1050446/000119312526286871/mstr-20260629.htm">SEC, 2026-06-29</a>; <a href="https://www.sec.gov/Archives/edgar/data/1050446/000119312526295586/mstr-20260706.htm">SEC, 2026-07-06</a>.</li>
+<li><strong>Zcash：Orchard、緊急アップグレード、そして価格急落:</strong> <a href="https://zfnd.org/zebra-4-5-3-and-5-0-0-emergency-soft-fork-and-nu6-2-activation/">Zcash Foundation、6月3日：緊急アップグレード NU6.2</a>; <a href="https://shieldedlabs.net/the-orchard-counterfeiting-vulnerability/">Shielded Labs、6月4日：Orchardの脆弱性</a>; <a href="https://www.theblock.co/news/ecosystems/2026-06-05-zcash-selloff-extends-past-50-amid-bug-disclosure-as-liquidations-top-100-million-403791">『The Block』、6月5日：情報公開を受けてZECの価格が急落</a>.</li>
 </ul>
 </details>
+<p class="hl-copy"><em>訂正（2026年12月29日）：6月に公表されたZcashの「Orchard」脆弱性に関する記述および関連する出典を追加しました。また、翻訳文において、6月に報告された内容のうち誤解を招く可能性のある表現2箇所を修正しました。</em></p>
 </div>
 

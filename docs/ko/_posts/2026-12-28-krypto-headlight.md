@@ -140,7 +140,8 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <p class="hl-copy">비트코인 32개.</p>
 <p class="hl-copy">6월은 이처럼 소규모의 거래량으로 시작되었다. 그 자체만으로는 전 세계 시장을 파멸로 몰아넣을 만한 규모의 거래는 없었다. 하지만 한 사람은, 아마도 가장 유명한 비트코인 구매자조차도 자신의 약속에 한계가 있음을 깨달았다고 밝혔다. 바로 다음 결제 기한이었다.</p>
 <h3 id="subsection-22">그 돈은 약속이 있었다</h3>
-<p class="hl-copy">6월 5일, 비트코인 가격은 한때 약 59,100달러까지 떨어지며 2024년 가을 이후 처음으로 60,000달러 아래로 내려갔다. 1월에는 새로운 사상 최고치를 기록하기까지 얼마나 걸릴지에 대한 논의가 오갔었다. 이제는 6만 명이 버틸 수 있을지 여부가 관건이 되었다.</p>
+<p class="hl-copy">6월 5일, 비트코인 가격은 한때 약 59,100달러까지 떨어지며 2024년 가을 이후 처음으로 60,000달러 아래로 내려갔다. 지난 1월만 해도 새로운 사상 최고가를 기록하기까지 얼마나 걸릴지에 대한 논의가 오갔었다. 그러나 이제는 60,000달러 선을 지킬 수 있을지 여부가 쟁점이 되었다.</p>
+<p class="hl-copy">Zcash는 더 큰 타격을 입었습니다. 6월 4일, Shielded Labs는 5월 말에 발견된 ‘Shielded Orchard’ 풀의 취약점을 공개했는데, 이 취약점을 통해 해당 풀에서 감지되지 않은 채 위조된 ZEC가 생성될 수 있었던 것으로 드러났습니다. 6월 3일 긴급 업그레이드를 통해 이 취약점은 이미 해결되었으나, 그 이전에 악용되었는지 여부는 확실하게 밝혀지지 않았다. 이 사실이 알려지자 ZEC는 일시적으로 가치의 절반 이상을 잃었는데, 이는 통화 공급량의 검증 가능한 무결성에 신뢰도가 달려 있던 이 암호화폐에 있어 쓰라린 신뢰의 충격이었다.</p>
 <p class="hl-copy">로이터는 이번 금요일 금융 시장의 관심 변화가 있었다고 보도했다. 인공지능에 대한 열기와 대형 기술 기업들의 임박한 기업공개(IPO)가 투자자들을 끌어모은 반면, 한때 투기꾼들의 사랑을 받았던 종목은 빛을 잃었다. 그리고 6월 12일, 이러한 이야기 중 하나가 역사적인 규모를 띤 사건으로 번졌습니다. 스페이스X가 상장했다. 이번 기업공개 규모는 750억 달러에 달했다. 첫 거래일 주가는 약 19% 상승했다. 장 마감 시점 스페이스X의 시가총액은 약 2.1조 달러로 집계되었다.</p>
 <p class="hl-copy">그 평가가 타당하다고 생각할 필요는 없었지만, 그 순간 무슨 일이 벌어지고 있는지 알아차릴 수는 있었다. 비트코인은 투자자들의 관심과 자금을 놓고 경쟁을 벌이게 되었다. 암호화폐 시장에서 SpaceX나 AI 관련 주식으로 얼마나 많은 자금이 직접 유입되었는지는 이 수치만으로는 파악할 수 없다. 금융 시장은 비트코인에 대한 충성 서약을 한 적이 없었다.</p>
 <p class="hl-copy">그 돈은 분명히 다자간 연애 성향을 띠고 있었던 것 같다.</p>
@@ -163,7 +164,7 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <p class="hl-copy">6월 29일, Strategy는 자사의 비트코인 보유분을 통해 수익을 창출하기 위한 공식 프로그램을 발표했다. 비트코인 매각으로 발생한 최대 12억 5천만 달러의 추가 수익은 달러 준비금 조달에 사용될 수 있었다. 또한, 우선배당금 지급, 이자 지급 및 특정 조건 하에서 자사주 매입 자금을 조달하기 위한 매각도 승인된 바 있다. 상당한 재정적 부담을 안고 있는 기업의 입장에서 보면 이는 이해할 수 있는 조치였다. 새로운 지침은 이러한 매각을 허용했으나, Strategy에 이를 의무화하지는 않았다. 하지만 어느새 비트코인 판매는 더 이상 상상조차 할 수 없는 예외적인 사례가 아니게 되었다. 그는 기업 전략의 일환이었습니다.</p>
 <p class="hl-copy">6월 마지막 날, 140개 이상의 기업이 참여한 한 이니셔티브가 ‘오픈 USD(Open USD)’라는 새로운 스테이블코인을 발표했다. 참여 기업으로는 비자, 마스터카드, 스트라이프, 코인베이스를 비롯해 수많은 은행 및 기술 기업들이 포함되었다. 예비 수익은 관리 수수료를 공제한 후 참여 파트너들에게 배분되어야 한다. 지난 5월 디지털 화폐 수익을 둘러싼 분쟁이 새로운 국면을 맞이했다.</p>
 <p class="hl-copy">6월 30일 당시 대중이 아직 알지 못했던 사실은, Strategy가 그 달의 마지막 이틀 동안 이미 비트코인을 다시 매도했다는 점이었다. 이번에는 32개가 문제가 아니었습니다. 그 수가 몇 명이었는지는 7월 6일에 전 세계가 알게 될 것이다.</p>
-<p class="hl-copy">그런데 하필이면 많은 사람들이 의지했던 바로 그 구매자가 판매자가 되어버렸다면, 누가 그에게서 비트코인을 사줄까요? 상반기가 끝났다. 두 번째 사람은 이미 대답을 준비해 두었다.</p>
+<p class="hl-copy">그런데 하필이면 많은 이들이 의지했던 바로 그 구매자가 판매자가 되어버렸다면, 누가 그에게서 비트코인을 사줄 것인가? 상반기가 끝났다. 하반기에는 이미 그 해답이 드러날 것으로 보였다.</p>
 <p class="hl-copy"><em>다음 편에서 계속됩니다.</em></p>
 <hr>
 <h2 id="sources">출처 및 데이터 근거</h2>
@@ -254,7 +255,9 @@ discussion_url: https://github.com/Dudelytics/krypto-headlight/discussions
 <strong>주가 및 ETF 자금 흐름:</strong> <a href="https://coinmarketcap.com/historical/20251231/">CoinMarketCap, 2025-12-31</a>; <a href="https://coinmarketcap.com/historical/20260531/">2026-05-31</a>; <a href="https://coinmarketcap.com/historical/20260630/">2026-06-30</a>; <a href="https://www.theblock.co/news/markets/2026-06-30-bitcoin-etf-worst-month-yet-406802">The Block / SoSoValue, 2026-06-30</a>.</li>
 <li>
 <strong>Open USD 및 6월 마감:</strong> <a href="https://joinopenstandard.com/blog/introducing-open-usd">Open Standard, 2026-06-30</a>; <a href="https://www.sec.gov/Archives/edgar/data/1050446/000119312526286871/mstr-20260629.htm">SEC, 2026-06-29</a>; <a href="https://www.sec.gov/Archives/edgar/data/1050446/000119312526295586/mstr-20260706.htm">SEC, 2026-07-06</a>.</li>
+<li><strong>Zcash: Orchard, 긴급 업그레이드 및 가격 급락:</strong> <a href="https://zfnd.org/zebra-4-5-3-and-5-0-0-emergency-soft-fork-and-nu6-2-activation/">Zcash 재단, 6월 3일: 긴급 업그레이드 NU6.2</a>; <a href="https://shieldedlabs.net/the-orchard-counterfeiting-vulnerability/">Shielded Labs, 6월 4일: Orchard 취약점</a>; <a href="https://www.theblock.co/news/ecosystems/2026-06-05-zcash-selloff-extends-past-50-amid-bug-disclosure-as-liquidations-top-100-million-403791">The Block, 6월 5일: 소식 전해진 후 ZEC 가격 급락</a>.</li>
 </ul>
 </details>
+<p class="hl-copy"><em>정정, 2026년 12월 29일: 6월에 공개된 Zcash의 Orchard 취약점에 대한 내용과 관련 출처가 추가되었습니다. 또한 번역본에서 6월과 관련된 오해의 소지가 있는 두 가지 표현이 수정되었습니다.</em></p>
 </div>
 
